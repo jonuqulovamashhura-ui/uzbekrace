@@ -1,0 +1,176 @@
+{
+  "note": "Written by scripts/assets/props.mjs. Street furniture (Poly Haven, CC0).",
+  "props": {
+    "hydrant": {
+      "url": "/props/hydrant.glb",
+      "group": "street",
+      "size": [
+        0.273,
+        0.799,
+        0.317
+      ],
+      "tris": 2390,
+      "bytes": 119924,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/fire_hydrant",
+        "licence": "CC0-1.0",
+        "author": "Gonçalo Felício",
+        "name": "Fire Hydrant",
+        "modified": "simplified, recentred, recompressed"
+      }
+    },
+    "bin": {
+      "url": "/props/bin.glb",
+      "group": "street",
+      "size": [
+        0.649,
+        0.906,
+        0.552
+      ],
+      "tris": 1200,
+      "bytes": 123324,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/metal_trash_can",
+        "licence": "CC0-1.0",
+        "author": "GurJas Studios",
+        "name": "Metal Trash Can",
+        "modified": "simplified, recentred, recompressed"
+      }
+    },
+    "utility": {
+      "url": "/props/utility.glb",
+      "group": "street",
+      "size": [
+        0.92,
+        1.119,
+        0.431
+      ],
+      "tris": 1599,
+      "bytes": 99580,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/utility_box_02",
+        "licence": "CC0-1.0",
+        "author": "James Ray Cock",
+        "name": "Utility Box 02",
+        "modified": "simplified, recentred, recompressed"
+      }
+    },
+    "welder": {
+      "url": "/props/welder.glb",
+      "group": "garage",
+      "size": [
+        0.837,
+        1.558,
+        0.655
+      ],
+      "tris": 3106,
+      "bytes": 137272,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/portable_welding_cart",
+        "licence": "CC0-1.0",
+        "author": "Georgii Gorbunov",
+        "name": "Portable Welding Cart",
+        "modified": "simplified, recentred, recompressed"
+      }
+    },
+    "generator": {
+      "url": "/props/generator.glb",
+      "group": "garage",
+      "size": [
+        0.809,
+        0.575,
+        0.538
+      ],
+      "tris": 4094,
+      "bytes": 245868,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/portable_generator",
+        "licence": "CC0-1.0",
+        "author": "James Ray Cock",
+        "name": "Portable Generator",
+        "modified": "simplified, recentred, recompressed"
+      }
+    },
+    "toolbox": {
+      "url": "/props/toolbox.glb",
+      "group": "garage",
+      "size": [
+        0.4,
+        0.305,
+        0.268
+      ],
+      "tris": 1980,
+      "bytes": 139880,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/metal_toolbox",
+        "licence": "CC0-1.0",
+        "author": "Mateusz Sadek",
+        "name": "Metal Toolbox",
+        "modified": "simplified, recentred, recompressed"
+      }
+    },
+    "crate": {
+      "url": "/props/crate.glb",
+      "group": "garage",
+      "size": [
+        0.481,
+        0.265,
+        0.265
+      ],
+      "tris": 10728,
+      "bytes": 306052,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/plastic_crate_03",
+        "licence": "CC0-1.0",
+        "author": "Pacific Penguin",
+        "name": "Plastic Crate 03",
+        "modified": "simplified, recentred, recompressed"
+      }
+    },
+    "box": {
+      "url": "/props/box.glb",
+      "group": "garage",
+      "size": [
+        0.385,
+        0.341,
+        0.516
+      ],
+      "tris": 900,
+      "bytes": 92996,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/cardboard_box_01",
+        "licence": "CC0-1.0",
+        "author": "Rahul Chaudhary",
+        "name": "Cardboard Box 01",
+        "modified": "simplified, recentred, recompressed"
+      }
+    },
+    "barrel": {
+      "url": "/props/barrel.glb",
+      "group": "garage",
+      "size": [
+        0.634,
+        0.93,
+        0.639
+      ],
+      "tris": 1473,
+      "bytes": 104772,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/barrel_03",
+        "licence": "CC0-1.0",
+        "author": "Serhii Khromov",
+        "name": "Barrel 03",
+        "modified": "simplified, recentred, recompressed"
+      }
+    }
+  }
+}

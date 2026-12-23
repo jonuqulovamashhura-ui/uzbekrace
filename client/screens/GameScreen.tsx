@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+﻿import { useEffect, useState } from 'react';
 import { Hud, useHud } from '../components/Hud';
 import { Minimap, FullMap } from '../components/Minimap';
 import { TouchControls } from '../components/TouchControls';
@@ -21,7 +21,7 @@ export function GameScreen() {
 
   useEffect(() => {
     const m = () => setMap((v) => !v);
-    addEventListener('revline:map', m);
+    addEventListener('UzbekRace:map', m);
     let n = 0;
     const show = (b: Omit<Banner, 'id'>, ms = 2600) => {
       const id = ++n;
@@ -38,7 +38,7 @@ export function GameScreen() {
         show({ title: `${name ?? 'Winner'} wins!`, sub: 'Finish within 60 s or DNF' }, 3500);
       }
     });
-    return () => { removeEventListener('revline:map', m); off(); };
+    return () => { removeEventListener('UzbekRace:map', m); off(); };
   }, [slot, room?.players]);
 
   if (!room) return null;
@@ -93,3 +93,5 @@ function Spectate() {
     </div>
   );
 }
+
+

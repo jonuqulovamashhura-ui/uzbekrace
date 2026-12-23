@@ -1,4 +1,4 @@
-// Frame-rate benchmark across the graphics presets, on a running dev or production server.
+﻿// Frame-rate benchmark across the graphics presets, on a running dev or production server.
 //
 //   npx tsx scripts/perf.ts [--url http://localhost:8080] [--presets low,medium,high,ultra,cinematic]
 //                           [--size 1920x1080] [--backend webgpu|webgl] [--out docs/benchmarks/x.json]
@@ -29,17 +29,17 @@ const results: Record<string, unknown> = { size: `${W}x${H}`, vsync, backend, da
 for (const preset of presets) {
   const browser = await chromium.launch({ headless: true, args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist', '--enable-unsafe-webgpu', ...(vsync ? [] : ['--disable-gpu-vsync', '--disable-frame-rate-limit']), '--autoplay-policy=no-user-gesture-required'] });
   const ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
-  await ctx.addInitScript(`try { const k='revline:settings:v1'; const s=JSON.parse(localStorage.getItem(k)||'{}'); s.graphics='${preset}'; s.graphicsChosen=true; s.backend='${backend}'; s.muted=true; s.dynamicResolution=${process.argv.includes('--dynamic')}; localStorage.setItem(k, JSON.stringify(s)); } catch {}`);
+  await ctx.addInitScript(`try { const k='UzbekRace:settings:v1'; const s=JSON.parse(localStorage.getItem(k)||'{}'); s.graphics='${preset}'; s.graphicsChosen=true; s.backend='${backend}'; s.muted=true; s.dynamicResolution=${process.argv.includes('--dynamic')}; localStorage.setItem(k, JSON.stringify(s)); } catch {}`);
   const page = await ctx.newPage();
   page.on('pageerror', (e) => console.error('[page error]', e.message));
   await page.goto(url);
-  await page.waitForFunction('window.revline && window.revline.game.ready', undefined, { timeout: 120_000 });
+  await page.waitForFunction('window.UzbekRace && window.UzbekRace.game.ready', undefined, { timeout: 120_000 });
   if (!results.gpu) results.gpu = await page.evaluate(`(() => { const gl = document.createElement('canvas').getContext('webgl2'); const i = gl.getExtension('WEBGL_debug_renderer_info'); return i ? gl.getParameter(i.UNMASKED_RENDERER_WEBGL) : 'unknown'; })()`);
   await page.evaluate(`(async () => { revlineSession.createRoom('Perf'); await new Promise(r => setTimeout(r, 1500)); })()`);
   const rows: Record<string, unknown> = {};
   for (const s of SCENES) {
     const res = await page.evaluate(`(async () => {
-      const S = revlineSession, G = revline.game;
+      const S = revlineSession, G = UzbekRace.game;
       await S.act({ kind: 'lobby' }).catch(() => {});
       await new Promise(r => setTimeout(r, 400));
       await S.act({ kind: 'settings', settings: ${JSON.stringify({ laps: 2, ...s.settings })} });
@@ -61,3 +61,5 @@ for (const preset of presets) {
   await browser.close();
 }
 writeFileSync(arg('out', vsync ? 'docs/perf.json' : 'docs/perf-uncapped.json'), `${JSON.stringify(results, null, 2)}\n`);
+
+

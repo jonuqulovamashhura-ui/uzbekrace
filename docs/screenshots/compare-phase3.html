@@ -1,6 +1,6 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Revline: GPU and pedestrian upgrade, before and after</title>
+<title>UzbekRace: GPU and pedestrian upgrade, before and after</title>
 <style>
   :root { color-scheme: dark; }
   body { margin: 0; padding: 28px clamp(14px, 4vw, 48px) 60px; background: #08090b; color: #f2f3f5; font: 15px/1.5 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
@@ -12,7 +12,7 @@
   figcaption b { color: #ff4a26; text-transform: uppercase; letter-spacing: 0.08em; }
   @media (max-width: 800px) { .pair { grid-template-columns: 1fr; } }
 </style></head><body>
-<h1>Revline: GPU and pedestrian upgrade, before and after</h1>
+<h1>UzbekRace: GPU and pedestrian upgrade, before and after</h1>
 <p>The same views captured by <code>scripts/shots.ts</code> on the High preset at 1600 × 900 on an Apple M1 Pro in headless Chromium. <b>Before</b> is the start of this upgrade (WebGL renderer, stylised pedestrians); <b>after</b> is the WebGPU renderer with the new pedestrians. Numbers under each image are measured in that run; frame rates during these shots include pipeline compilation right after a race starts, so see <code>docs/benchmarks/</code> for steady-state frame rates. Pedestrians are placed by the shot script only in the staged pedestrian views (lineups and the knock-down); everywhere else they are the live crowd.</p>
 <h2>Matched views</h2>
 <h2>Downtown by day, chase camera at 88 km/h</h2><div class="pair"><figure><img src="phase3/before/02-day-chase.jpg" alt="Downtown by day, chase camera at 88 km/h before" loading="lazy"><figcaption><b>before</b> · 54 fps · 794 draws · 3.1 M tris</figcaption></figure><figure><img src="phase3/after/02-day-chase.jpg" alt="Downtown by day, chase camera at 88 km/h after" loading="lazy"><figcaption><b>after</b> · 56 fps · GPU 4.5 ms · 1300 draws · 5.8 M tris · 4 people in view</figcaption></figure></div>
@@ -44,3 +44,5 @@
 <div class="pair"><figure><img src="phase3/after/19-suv.jpg" alt="SUV" loading="lazy"><figcaption><b>SUV</b> · 60 fps · GPU 3.4 ms · 729 draws · 0.9 M tris · 0 people in view</figcaption></figure><figure><img src="phase3/after/00-menu.jpg" alt="Main menu" loading="lazy"><figcaption><b>Main menu</b></figcaption></figure></div>
 <div class="pair"><figure><img src="phase3/after/01-lobby.jpg" alt="Lobby" loading="lazy"><figcaption><b>Lobby</b></figcaption></figure><figure><img src="phase3/after/01-garage.jpg" alt="Garage" loading="lazy"><figcaption><b>Garage</b></figcaption></figure></div>
 </body></html>
+
+

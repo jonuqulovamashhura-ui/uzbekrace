@@ -1,4 +1,4 @@
-// Captures the README screenshots from a running dev server (npm run dev) with a GPU-backed
+﻿// Captures the README screenshots from a running dev server (npm run dev) with a GPU-backed
 // Chromium (WebGPU, High preset): menu, lobby, garage, races by day, sunset, night and rain, the
 // city map and a pit stop.
 // Saved as JPEG (small enough to keep in the repository) in docs/screenshots/readme/.
@@ -32,14 +32,14 @@ async function race(page: Page, settings: Record<string, unknown>, vehicle = 'or
     await S.act({ kind: 'garage', garage: { kind: 'vehicle', vehicleId: '${vehicle}' } });
     await S.act({ kind: 'settings', settings: ${JSON.stringify({ laps: 2, weather: 'clear', wear: 'on', traffic: 'light', ...settings })} });
     await S.act({ kind: 'start' });
-    revline.game.debugCam = null;
+    UzbekRace.game.debugCam = null;
     await new Promise(r => setTimeout(r, 7600));`);
 }
 
 /** Drives the local car into the pit box and holds it there until the stop starts. */
 async function pitIn(page: Page) {
   return js<string>(page, `
-    const G = revline.game, box = G.route().pit;
+    const G = UzbekRace.game, box = G.route().pit;
     const press = (code, on) => dispatchEvent(new KeyboardEvent(on ? 'keydown' : 'keyup', { code }));
     const t0 = performance.now();
     while (performance.now() - t0 < 40000) {
@@ -68,11 +68,11 @@ async function pitIn(page: Page) {
 async function main() {
   const browser = await chromium.launch({ headless: true, args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist', '--enable-webgl', '--enable-unsafe-webgpu', '--autoplay-policy=no-user-gesture-required'] });
   const ctx = await browser.newContext({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 });
-  await ctx.addInitScript(`try { const k='revline:settings:v1'; const s=JSON.parse(localStorage.getItem(k)||'{}'); s.graphics='high'; s.graphicsChosen=true; s.backend='webgpu'; s.dynamicResolution=false; s.volumes={master:0,engine:0,environment:0,music:0,sfx:0}; localStorage.setItem(k, JSON.stringify(s)); } catch {}`);
+  await ctx.addInitScript(`try { const k='UzbekRace:settings:v1'; const s=JSON.parse(localStorage.getItem(k)||'{}'); s.graphics='high'; s.graphicsChosen=true; s.backend='webgpu'; s.dynamicResolution=false; s.volumes={master:0,engine:0,environment:0,music:0,sfx:0}; localStorage.setItem(k, JSON.stringify(s)); } catch {}`);
   const page = await ctx.newPage();
   page.on('pageerror', (e) => console.error('[page error]', e.message));
   await page.goto(url);
-  await page.waitForFunction('window.revline && window.revline.game.ready', undefined, { timeout: 120_000 });
+  await page.waitForFunction('window.UzbekRace && window.UzbekRace.game.ready', undefined, { timeout: 120_000 });
   await page.waitForTimeout(3000);
   if (want('menu')) await shot(page, '01-menu');
   await js(page, `revlineSession.createRoom('Nova'); await new Promise(r => setTimeout(r, 1500));`);
@@ -117,3 +117,5 @@ async function main() {
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });
+
+

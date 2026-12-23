@@ -1,4 +1,4 @@
-// Procedurally generated textures (canvas): asphalt with lane markings, pavers, noise and normal
+﻿// Procedurally generated textures (canvas): asphalt with lane markings, pavers, noise and normal
 // maps, signs, number plates and soft particles. No downloaded or proprietary assets.
 
 import * as THREE from 'three';
@@ -338,7 +338,7 @@ export function billboardTexture(v: number): THREE.Texture {
   ctx.fillRect(0, 0, 512, 256);
   ctx.fillStyle = '#fff';
   ctx.font = 'italic bold 78px Arial';
-  ctx.fillText(['REVLINE', 'NITRO FUEL', 'PORT REVEL'][v % 3], 30, 140);
+  ctx.fillText(['UzbekRace', 'NITRO FUEL', 'UzbekRace'][v % 3], 30, 140);
   ctx.font = '28px Arial';
   ctx.fillText(['Street racing, done right.', 'Open 24/7 on the Ring', 'Welcome to the coast'][v % 3], 34, 200);
   const t = finish(c, { repeat: false });
@@ -387,3 +387,5 @@ export function parkingTexture(): THREE.Texture {
   cache.set('parking', t);
   return t;
 }
+
+

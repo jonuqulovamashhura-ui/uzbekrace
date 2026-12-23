@@ -1,0 +1,77 @@
+{
+  "note": "Written by scripts/assets/environment.mjs. HDR environments (Poly Haven, CC0).",
+  "environments": {
+    "day": {
+      "url": "/hdri/wide_street_01_1k.hdr",
+      "id": "wide_street_01",
+      "bytes": 1474393,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/wide_street_01",
+        "licence": "CC0-1.0",
+        "author": "Sergej Majboroda",
+        "name": "Wide Street 01"
+      }
+    },
+    "morning": {
+      "url": "/hdri/wide_street_02_1k.hdr",
+      "id": "wide_street_02",
+      "bytes": 1519162,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/wide_street_02",
+        "licence": "CC0-1.0",
+        "author": "Sergej Majboroda",
+        "name": "Wide Street 02"
+      }
+    },
+    "overcast": {
+      "url": "/hdri/urban_street_01_1k.hdr",
+      "id": "urban_street_01",
+      "bytes": 1840705,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/urban_street_01",
+        "licence": "CC0-1.0",
+        "author": "Andreas Mischok",
+        "name": "Urban Street 01"
+      }
+    },
+    "sunset": {
+      "url": "/hdri/sunset_jhbcentral_1k.hdr",
+      "id": "sunset_jhbcentral",
+      "bytes": 1573705,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/sunset_jhbcentral",
+        "licence": "CC0-1.0",
+        "author": "Greg Zaal, Dimitrios Savva",
+        "name": "Joburg Central Sunset"
+      }
+    },
+    "night": {
+      "url": "/hdri/hansaplatz_1k.hdr",
+      "id": "hansaplatz",
+      "bytes": 1728448,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/hansaplatz",
+        "licence": "CC0-1.0",
+        "author": "Greg Zaal",
+        "name": "Hansaplatz"
+      }
+    },
+    "garage": {
+      "url": "/hdri/autoshop_01_1k.hdr",
+      "id": "autoshop_01",
+      "bytes": 1622432,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/autoshop_01",
+        "licence": "CC0-1.0",
+        "author": "Oliksiy Yakovlyev",
+        "name": "Autoshop 01"
+      }
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+  "preset": "high",
+  "car-kessler-mito": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3,
+    "calls": 505,
+    "tris": 3507402
+  },
+  "car-vanta-pulse": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 4,
+    "calls": 601,
+    "tris": 3603384
+  },
+  "car-orion-sabre": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.6,
+    "calls": 511,
+    "tris": 3556346
+  },
+  "car-hakuto-ryu": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 4.1,
+    "calls": 604,
+    "tris": 3598269
+  },
+  "car-brava-stallion": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 4.6,
+    "calls": 707,
+    "tris": 3647632
+  },
+  "car-ironclad-brute": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 4.8,
+    "calls": 961,
+    "tris": 3793250
+  },
+  "car-strada-veloce": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 4.8,
+    "calls": 787,
+    "tris": 3638092
+  },
+  "car-taiga-ranger": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.9,
+    "calls": 518,
+    "tris": 3594378
+  },
+  "car-kaido-drift": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 4.7,
+    "calls": 701,
+    "tris": 3609006
+  },
+  "car-rosso-classico": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 4,
+    "calls": 591,
+    "tris": 3558746
+  },
+  "car-meridian-72": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 5.3,
+    "calls": 771,
+    "tris": 3657520
+  },
+  "car-nimbus-aero": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 5.4,
+    "calls": 506,
+    "tris": 3746003
+  }
+}

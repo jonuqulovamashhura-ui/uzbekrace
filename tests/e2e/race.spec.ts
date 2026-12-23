@@ -1,4 +1,4 @@
-// Browser end-to-end test: two real Chromium players (host + guest via the invitation link) go
+﻿// Browser end-to-end test: two real Chromium players (host + guest via the invitation link) go
 // through the lobby, garage, ready-up and a race, with visual checks that the 3D scene renders.
 
 import { expect, test, type Page } from '@playwright/test';
@@ -40,7 +40,7 @@ test('host and guest play through lobby, garage and a race', async ({ browser },
   const opts = { viewport: { width: 960, height: 540 } };
   const hostCtx = await browser.newContext(opts);
   const guestCtx = await browser.newContext(opts);
-  for (const c of [hostCtx, guestCtx]) await c.addInitScript(() => localStorage.setItem('revline:settings:v1', JSON.stringify({ graphics: 'low' })));
+  for (const c of [hostCtx, guestCtx]) await c.addInitScript(() => localStorage.setItem('UzbekRace:settings:v1', JSON.stringify({ graphics: 'low' })));
   const host = await hostCtx.newPage();
   const guest = await guestCtx.newPage();
   const hostErrors = watchErrors(host);
@@ -114,3 +114,5 @@ test('invalid invitation shows a friendly message', async ({ page }) => {
   await page.goto('/r/AAAAAAAAAAAAAAAAAAAAAA');
   await expect(page.getByText(/does not exist/i)).toBeVisible({ timeout: 30_000 });
 });
+
+

@@ -1,0 +1,2415 @@
+{
+ "id": "urban-facade",
+ "url": "/kits/urban-facade.glb",
+ "source": {
+  "kind": "licensed",
+  "url": "https://polyhaven.com/a/modular_urban_apartments_facade",
+  "licence": "CC0-1.0",
+  "attribution": "Modular Urban Apartments Facade, Poly Haven (CC0). Simplified and recompressed."
+ },
+ "bytes": 2381528,
+ "tris": {
+  "before": 270045,
+  "after": 56326
+ },
+ "parts": {
+  "door_angled_small_01": {
+   "tris": 624,
+   "min": [
+    -2.162,
+    0,
+    -1.193
+   ],
+   "max": [
+    -0.807,
+    2.81,
+    0.162
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "door_centered_small_01": {
+   "tris": 637,
+   "min": [
+    -2.24,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.76,
+    2.81,
+    0.198
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "door_centered_large_01": {
+   "tris": 826,
+   "min": [
+    -2.54,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.46,
+    2.81,
+    0.198
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "door_angled_large_01": {
+   "tris": 1078,
+   "min": [
+    -2.874,
+    0,
+    -1.905
+   ],
+   "max": [
+    -1.095,
+    2.81,
+    -0.126
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "door_offset_small_01": {
+   "tris": 358,
+   "min": [
+    -1.31,
+    0,
+    -0.2
+   ],
+   "max": [
+    -0.19,
+    2.26,
+    0.03
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects"
+   ]
+  },
+  "door_offset_small_02": {
+   "tris": 352,
+   "min": [
+    -2.81,
+    0,
+    -0.2
+   ],
+   "max": [
+    -1.69,
+    2.26,
+    0.03
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects"
+   ]
+  },
+  "door_centered_small_02": {
+   "tris": 352,
+   "min": [
+    -2.06,
+    0,
+    -0.2
+   ],
+   "max": [
+    -0.94,
+    2.26,
+    0.03
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects"
+   ]
+  },
+  "door_window_small_01": {
+   "tris": 842,
+   "min": [
+    -2.81,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.19,
+    2.3,
+    0.148
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "door_window_small_05": {
+   "tris": 792,
+   "min": [
+    -2.81,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.19,
+    2.3,
+    0.148
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "door_window_small_09": {
+   "tris": 718,
+   "min": [
+    -2.67,
+    0,
+    -0.214
+   ],
+   "max": [
+    -0.19,
+    2.26,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass",
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "door_window_small_03": {
+   "tris": 1119,
+   "min": [
+    -2.81,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.01,
+    2.81,
+    0.198
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "door_window_small_07": {
+   "tris": 1076,
+   "min": [
+    -2.81,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.01,
+    2.81,
+    0.198
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "door_window_small_011": {
+   "tris": 990,
+   "min": [
+    -2.67,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.01,
+    2.81,
+    0.198
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass",
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "door_offset_small_04": {
+   "tris": 637,
+   "min": [
+    -2.99,
+    0,
+    -0.24
+   ],
+   "max": [
+    -1.51,
+    2.81,
+    0.198
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "door_offset_small_03": {
+   "tris": 637,
+   "min": [
+    -1.49,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.01,
+    2.81,
+    0.198
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "door_window_small_02": {
+   "tris": 847,
+   "min": [
+    -2.81,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.19,
+    2.3,
+    0.148
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "door_window_small_04": {
+   "tris": 1109,
+   "min": [
+    -2.99,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.19,
+    2.81,
+    0.198
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "door_window_small_06": {
+   "tris": 795,
+   "min": [
+    -2.81,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.19,
+    2.3,
+    0.148
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "door_window_small_08": {
+   "tris": 1076,
+   "min": [
+    -2.99,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.19,
+    2.81,
+    0.198
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "door_window_small_010": {
+   "tris": 716,
+   "min": [
+    -2.81,
+    0,
+    -0.214
+   ],
+   "max": [
+    -0.33,
+    2.26,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass",
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "door_window_small_012": {
+   "tris": 999,
+   "min": [
+    -2.99,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.33,
+    2.81,
+    0.198
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass",
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "cornice_end_02": {
+   "tris": 90,
+   "min": [
+    0,
+    0,
+    -0.1
+   ],
+   "max": [
+    0.14,
+    0.2,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "cornice_end_01": {
+   "tris": 90,
+   "min": [
+    -0.14,
+    0,
+    -0.1
+   ],
+   "max": [
+    0,
+    0.2,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "cornice_standard_standard_01": {
+   "tris": 18,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    0.2,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "cornice_standard_angled_large_01": {
+   "tris": 136,
+   "min": [
+    -3.04,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    0.2,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "cornice_standard_angled_small_01": {
+   "tris": 132,
+   "min": [
+    -2.04,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    0.2,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "cornice_standard_corner_large_01": {
+   "tris": 74,
+   "min": [
+    -3.04,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    0.2,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "cornice_standard_corner_large_02": {
+   "tris": 74,
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    0.2,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "cornice_standard_corner_small_01": {
+   "tris": 74,
+   "min": [
+    -2.04,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    0.2,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "cornice_standard_corner_small_02": {
+   "tris": 74,
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    0.2,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "cornice_pier_angled_01": {
+   "tris": 56,
+   "min": [
+    -0.247,
+    0,
+    -0.177
+   ],
+   "max": [
+    0.25,
+    0.2,
+    0.1
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "cornice_pier_corner_01": {
+   "tris": 56,
+   "min": [
+    -0.1,
+    0,
+    -0.25
+   ],
+   "max": [
+    0.25,
+    0.2,
+    0.1
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "cornice_pier_standard_01": {
+   "tris": 42,
+   "min": [
+    -0.175,
+    0,
+    0
+   ],
+   "max": [
+    0.175,
+    0.2,
+    0.1
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "cornice_pier_corner_02": {
+   "tris": 98,
+   "min": [
+    -0.35,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    0.2,
+    0.35
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "crown_standard_angled_large_01": {
+   "tris": 1018,
+   "min": [
+    -3.33,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    0.75,
+    0.33
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_02"
+   ]
+  },
+  "crown_standard_standard_01": {
+   "tris": 466,
+   "min": [
+    -3,
+    0,
+    -0.1
+   ],
+   "max": [
+    0,
+    0.75,
+    0.33
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_02"
+   ]
+  },
+  "crown_standard_angled_small_01": {
+   "tris": 822,
+   "min": [
+    -2.33,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    0.75,
+    0.33
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_02"
+   ]
+  },
+  "crown_end_02": {
+   "tris": 323,
+   "min": [
+    0,
+    0,
+    -0.1
+   ],
+   "max": [
+    0.43,
+    0.75,
+    0.33
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_02"
+   ]
+  },
+  "crown_end_01": {
+   "tris": 321,
+   "min": [
+    -0.43,
+    0,
+    -0.1
+   ],
+   "max": [
+    0,
+    0.75,
+    0.33
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_02"
+   ]
+  },
+  "crown_standard_corner_large_01": {
+   "tris": 1163,
+   "min": [
+    -3.33,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    0.75,
+    0.33
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_02"
+   ]
+  },
+  "crown_standard_corner_large_02": {
+   "tris": 1107,
+   "min": [
+    -3,
+    0,
+    -3.1
+   ],
+   "max": [
+    0.1,
+    0.75,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_02"
+   ]
+  },
+  "crown_standard_corner_small_01": {
+   "tris": 903,
+   "min": [
+    -2.33,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    0.75,
+    0.33
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_02"
+   ]
+  },
+  "crown_standard_corner_small_02": {
+   "tris": 851,
+   "min": [
+    -2,
+    0,
+    -2.1
+   ],
+   "max": [
+    0.1,
+    0.75,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_02"
+   ]
+  },
+  "crown_pier_pedestal_01": {
+   "tris": 376,
+   "min": [
+    -0.355,
+    -0.055,
+    -0.1
+   ],
+   "max": [
+    0.355,
+    0.78,
+    0.425
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_02"
+   ]
+  },
+  "crown_pier_corner_01": {
+   "tris": 462,
+   "min": [
+    -0.425,
+    -0.055,
+    -0.43
+   ],
+   "max": [
+    0.43,
+    0.78,
+    0.425
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_02"
+   ]
+  },
+  "crown_pier_angled_01": {
+   "tris": 470,
+   "min": [
+    -0.626,
+    -0.055,
+    -0.401
+   ],
+   "max": [
+    0.446,
+    0.78,
+    0.424
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_02"
+   ]
+  },
+  "crown_pier_corner_02": {
+   "tris": 468,
+   "min": [
+    -0.53,
+    -0.055,
+    -0.1
+   ],
+   "max": [
+    0.1,
+    0.78,
+    0.53
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_02"
+   ]
+  },
+  "dado_end_02": {
+   "tris": 40,
+   "min": [
+    0,
+    0,
+    -0.04
+   ],
+   "max": [
+    0.14,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_end_01": {
+   "tris": 40,
+   "min": [
+    -0.14,
+    0,
+    -0.04
+   ],
+   "max": [
+    0,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_door_centered_large_01": {
+   "tris": 48,
+   "min": [
+    -3,
+    0,
+    -0.04
+   ],
+   "max": [
+    0,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_door_centered_small_01": {
+   "tris": 48,
+   "min": [
+    -3,
+    0,
+    -0.04
+   ],
+   "max": [
+    0,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_door_angled_large_01": {
+   "tris": 56,
+   "min": [
+    -3.04,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_door_angled_small_01": {
+   "tris": 62,
+   "min": [
+    -2.04,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_door_centered_small_02": {
+   "tris": 48,
+   "min": [
+    -3,
+    0,
+    -0.04
+   ],
+   "max": [
+    0,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_door_offset_small_01": {
+   "tris": 40,
+   "min": [
+    -3,
+    0,
+    -0.04
+   ],
+   "max": [
+    0,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_door_offset_small_02": {
+   "tris": 40,
+   "min": [
+    -3,
+    0,
+    -0.04
+   ],
+   "max": [
+    0,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_door_window_small_01": {
+   "tris": 68,
+   "min": [
+    -3,
+    0,
+    -0.04
+   ],
+   "max": [
+    0,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_standard_standard_01": {
+   "tris": 8,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_standard_angled_large_01": {
+   "tris": 56,
+   "min": [
+    -3.04,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_standard_angled_small_01": {
+   "tris": 54,
+   "min": [
+    -2.04,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_standard_corner_large_01": {
+   "tris": 34,
+   "min": [
+    -3.04,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_standard_corner_large_02": {
+   "tris": 34,
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    0.5,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_standard_corner_small_01": {
+   "tris": 34,
+   "min": [
+    -2.04,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    0.5,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_standard_corner_small_02": {
+   "tris": 34,
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    0.5,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_pier_pedestal_01": {
+   "tris": 46,
+   "min": [
+    -0.2,
+    0,
+    0
+   ],
+   "max": [
+    0.2,
+    0.54,
+    0.13
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_pier_angled_01": {
+   "tris": 62,
+   "min": [
+    -0.29,
+    0,
+    -0.219
+   ],
+   "max": [
+    0.28,
+    0.54,
+    0.13
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_pier_corner_01": {
+   "tris": 62,
+   "min": [
+    -0.13,
+    0,
+    -0.28
+   ],
+   "max": [
+    0.28,
+    0.54,
+    0.13
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "dado_pier_corner_02": {
+   "tris": 114,
+   "min": [
+    -0.38,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    0.54,
+    0.38
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "wall_door_centered_large_01": {
+   "tris": 284,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_angled_large_01": {
+   "tris": 374,
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_angled_small_01": {
+   "tris": 328,
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_angled_large_01": {
+   "tris": 420,
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_angled_small_01": {
+   "tris": 352,
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_centered_large_01": {
+   "tris": 344,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_centered_large_02": {
+   "tris": 324,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_angled_small_02": {
+   "tris": 344,
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_angled_large_02": {
+   "tris": 422,
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_centered_large_03": {
+   "tris": 342,
+   "min": [
+    -3,
+    0,
+    -0.18
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_centered_double_03": {
+   "tris": 460,
+   "min": [
+    -3,
+    0,
+    -0.18
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_centered_double_02": {
+   "tris": 438,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_centered_double_01": {
+   "tris": 410,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_centered_small_01": {
+   "tris": 288,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_centered_small_02": {
+   "tris": 280,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_centered_small_02": {
+   "tris": 292,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_centered_small_03": {
+   "tris": 316,
+   "min": [
+    -3,
+    0,
+    -0.18
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_centered_small_01": {
+   "tris": 292,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_offset_small_05": {
+   "tris": 318,
+   "min": [
+    -3,
+    0,
+    -0.18
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_offset_small_03": {
+   "tris": 318,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_offset_small_01": {
+   "tris": 302,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_offset_small_06": {
+   "tris": 340,
+   "min": [
+    -3,
+    0,
+    -0.18
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_offset_small_04": {
+   "tris": 312,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_window_offset_small_02": {
+   "tris": 300,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_offset_small_01": {
+   "tris": 290,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_offset_small_02": {
+   "tris": 288,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_window_small_010": {
+   "tris": 416,
+   "min": [
+    -3,
+    0,
+    -0.18
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_window_small_06": {
+   "tris": 424,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_window_small_02": {
+   "tris": 398,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_window_small_01": {
+   "tris": 398,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_window_small_05": {
+   "tris": 422,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_window_small_09": {
+   "tris": 404,
+   "min": [
+    -3,
+    0,
+    -0.18
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_window_small_013": {
+   "tris": 430,
+   "min": [
+    -3,
+    0,
+    -0.18
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_window_small_08": {
+   "tris": 414,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_window_small_04": {
+   "tris": 398,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_window_small_012": {
+   "tris": 408,
+   "min": [
+    -3,
+    0,
+    -0.18
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_window_small_07": {
+   "tris": 420,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_window_small_03": {
+   "tris": 400,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_standard_standard_01": {
+   "tris": 192,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_standard_angled_large_01": {
+   "tris": 272,
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_standard_angled_small_01": {
+   "tris": 228,
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_standard_corner_large_01": {
+   "tris": 288,
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_standard_corner_large_02": {
+   "tris": 290,
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_standard_corner_small_01": {
+   "tris": 224,
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_standard_corner_small_02": {
+   "tris": 224,
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_offset_small_04": {
+   "tris": 286,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_door_offset_small_03": {
+   "tris": 296,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_pier_angled_01": {
+   "tris": 242,
+   "min": [
+    -0.173,
+    0,
+    -0.141
+   ],
+   "max": [
+    0.2,
+    3,
+    0.05
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_pier_corner_01": {
+   "tris": 322,
+   "min": [
+    -0.05,
+    0,
+    -0.2
+   ],
+   "max": [
+    0.2,
+    3,
+    0.05
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_pier_corner_02": {
+   "tris": 258,
+   "min": [
+    -0.3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    3,
+    0.3
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "wall_pier_standard_01": {
+   "tris": 374,
+   "min": [
+    -0.125,
+    0,
+    0
+   ],
+   "max": [
+    0.125,
+    3,
+    0.05
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_plaster"
+   ]
+  },
+  "base_end_02": {
+   "tris": 32,
+   "min": [
+    0,
+    0,
+    0
+   ],
+   "max": [
+    0.2,
+    0.75,
+    0.2
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "base_end_01": {
+   "tris": 34,
+   "min": [
+    -0.2,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    0.75,
+    0.2
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "base_standard_01": {
+   "tris": 8,
+   "min": [
+    -3,
+    0,
+    0
+   ],
+   "max": [
+    0,
+    0.75,
+    0.2
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "base_angled_large_01": {
+   "tris": 62,
+   "min": [
+    -3.2,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    0.75,
+    0.2
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "base_angled_small_01": {
+   "tris": 52,
+   "min": [
+    -2.2,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    0.75,
+    0.2
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "base_corner_large_02": {
+   "tris": 28,
+   "min": [
+    -3,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    0.75,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "base_corner_large_01": {
+   "tris": 34,
+   "min": [
+    -3.2,
+    0,
+    -3
+   ],
+   "max": [
+    0,
+    0.75,
+    0.2
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "base_corner_small_02": {
+   "tris": 28,
+   "min": [
+    -2,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    0.75,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "base_corner_small_01": {
+   "tris": 34,
+   "min": [
+    -2.2,
+    0,
+    -2
+   ],
+   "max": [
+    0,
+    0.75,
+    0.2
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "window_centered_large_02": {
+   "tris": 784,
+   "min": [
+    -2.56,
+    0.302,
+    -0.24
+   ],
+   "max": [
+    -0.44,
+    2.3,
+    0.148
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_angled_small_02": {
+   "tris": 451,
+   "min": [
+    -2,
+    0.302,
+    -1.066
+   ],
+   "max": [
+    -0.934,
+    2.3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_angled_large_02": {
+   "tris": 800,
+   "min": [
+    -2.818,
+    0.302,
+    -1.884
+   ],
+   "max": [
+    -1.045,
+    2.3,
+    -0.111
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_centered_large_01": {
+   "tris": 886,
+   "min": [
+    -2.56,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.44,
+    2.3,
+    0.148
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_angled_small_01": {
+   "tris": 489,
+   "min": [
+    -2,
+    0,
+    -1.066
+   ],
+   "max": [
+    -0.934,
+    2.3,
+    0
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_angled_large_01": {
+   "tris": 880,
+   "min": [
+    -2.853,
+    0,
+    -1.919
+   ],
+   "max": [
+    -1.081,
+    2.3,
+    -0.147
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_centered_large_03": {
+   "tris": 660,
+   "min": [
+    -2.37,
+    0.453,
+    -0.164
+   ],
+   "max": [
+    -0.63,
+    2.138,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass",
+    "modular_urban_apartments_facade_trim_01"
+   ]
+  },
+  "window_centered_double_02": {
+   "tris": 884,
+   "min": [
+    -2.81,
+    0.302,
+    -0.24
+   ],
+   "max": [
+    -0.19,
+    2.3,
+    0.148
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_centered_double_01": {
+   "tris": 974,
+   "min": [
+    -2.81,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.19,
+    2.3,
+    0.148
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_centered_double_03": {
+   "tris": 724,
+   "min": [
+    -2.67,
+    0.453,
+    -0.214
+   ],
+   "max": [
+    -0.33,
+    2.138,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01",
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_offset_small_03": {
+   "tris": 453,
+   "min": [
+    -1.31,
+    0.302,
+    -0.24
+   ],
+   "max": [
+    -0.19,
+    2.3,
+    0.148
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_offset_small_01": {
+   "tris": 485,
+   "min": [
+    -1.31,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.19,
+    2.3,
+    0.148
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_offset_small_05": {
+   "tris": 362,
+   "min": [
+    -1.17,
+    0.453,
+    -0.214
+   ],
+   "max": [
+    -0.33,
+    2.138,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01",
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_offset_small_04": {
+   "tris": 451,
+   "min": [
+    -2.81,
+    0.302,
+    -0.24
+   ],
+   "max": [
+    -1.69,
+    2.3,
+    0.148
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_offset_small_02": {
+   "tris": 489,
+   "min": [
+    -2.81,
+    0,
+    -0.24
+   ],
+   "max": [
+    -1.69,
+    2.3,
+    0.148
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_offset_small_06": {
+   "tris": 362,
+   "min": [
+    -2.67,
+    0.453,
+    -0.214
+   ],
+   "max": [
+    -1.83,
+    2.138,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01",
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_centered_small_02": {
+   "tris": 451,
+   "min": [
+    -2.06,
+    0.302,
+    -0.24
+   ],
+   "max": [
+    -0.94,
+    2.3,
+    0.148
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_centered_small_01": {
+   "tris": 489,
+   "min": [
+    -2.06,
+    0,
+    -0.24
+   ],
+   "max": [
+    -0.94,
+    2.3,
+    0.148
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  },
+  "window_centered_small_03": {
+   "tris": 362,
+   "min": [
+    -1.92,
+    0.453,
+    -0.214
+   ],
+   "max": [
+    -1.08,
+    2.138,
+    0.04
+   ],
+   "materials": [
+    "modular_urban_apartments_facade_trim_01",
+    "modular_urban_apartments_facade_objects",
+    "modular_urban_apartments_facade_glass"
+   ]
+  }
+ }
+}

@@ -1,4 +1,4 @@
-// Development entry: Vite (with hot reload) and the game server share one port.
+﻿// Development entry: Vite (with hot reload) and the game server share one port.
 import type { Connect } from 'vite';
 import { createServer as createVite } from 'vite';
 import { createGameServer } from './networking/server';
@@ -10,7 +10,7 @@ let vite: Connect.Server | null = null;
 const app = createGameServer({
   port,
   host: process.env.HOST ?? '0.0.0.0',
-  log: (m) => console.log(`[revline] ${m}`),
+  log: (m) => console.log(`[UzbekRace] ${m}`),
   middleware: (req, res, next) => (vite ? vite(req, res, next) : next()),
 });
 const viteServer = await createVite({
@@ -20,4 +20,6 @@ const viteServer = await createVite({
 });
 vite = viteServer.middlewares;
 await app.listen();
-console.log(`\n  Revline dev server: http://localhost:${port}\n`);
+console.log(`\n  UzbekRace dev server: http://localhost:${port}\n`);
+
+

@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+﻿import { useEffect, useRef } from 'react';
 import { game } from '../game/Game';
 import { getWorld } from '../../shared/maps/world';
 import { HALF, N, Surface } from '../../shared/maps/terrain';
@@ -170,10 +170,12 @@ export function FullMap({ onClose }: { onClose: () => void }) {
   return (
     <div className="fullmap" onClick={onClose}>
       <div className="fullmap-inner panel" onClick={(e) => e.stopPropagation()}>
-        <div className="fullmap-head"><h2>Port Revel</h2><span className="muted small">M or click outside to close</span></div>
+        <div className="fullmap-head"><h2>UzbekRace</h2><span className="muted small">M or click outside to close</span></div>
         <canvas ref={ref} width={900} height={900} />
         <div className="legend small muted">Downtown centre · Residential west · Industrial & docks east · Mountains north · Beach south · River west of downtown</div>
       </div>
     </div>
   );
 }
+
+

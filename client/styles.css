@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   --bg: #07090d;
   --panel: rgba(13, 16, 23, 0.84);
   --panel-solid: #0e1118;
@@ -399,7 +399,7 @@ select:disabled { opacity: 0.7; }
 .touch ~ .hud .speedo, .game-ui:has(.touch) .hud-br { bottom: 170px; }
 
 /* ------------------------------------------------------------------------------------------
-   Revline identity. Rev-limiter red on graphite, ice white type, angular motorsport geometry:
+   UzbekRace identity. Rev-limiter red on graphite, ice white type, angular motorsport geometry:
    hard corners, forward-leaning (skewed) controls and a slash mark that runs through the brand.
    Cyan is reserved for nitrous.
    ------------------------------------------------------------------------------------------ */
@@ -559,3 +559,5 @@ input[type=text], input:not([type]), select { border-radius: 4px; background: #0
 .sw.rim-own { background: conic-gradient(#eef0f3, #6b7280, #d9dde2, #3a3f46, #eef0f3); }
 .sw.rim-own::after { content: ''; }
 .sw:disabled { opacity: 0.35; cursor: not-allowed; }
+
+

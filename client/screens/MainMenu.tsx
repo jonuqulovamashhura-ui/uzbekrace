@@ -1,7 +1,7 @@
-// The first screen. Left: what Revline is, how a session works, and one clear call to action (host
+﻿// The first screen. Left: what UzbekRace is, how a session works, and one clear call to action (host
 // a room, or join one with a friend's link), plus the driving options people ask about first.
 // Centre: the car you will start in, parked in the city behind the menu. Right: tabs with that
-// car's measured numbers, a map of Port Revel and its race routes, the controls, and credits.
+// car's measured numbers, a map of UzbekRace and its race routes, the controls, and credits.
 
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createRoom, savedName } from '../state/session';
@@ -21,8 +21,8 @@ type Start = 'host' | 'join';
 type Tab = 'car' | 'map' | 'controls' | 'about';
 
 /** The car picked on the menu; the lobby switches to it once you are in a room. */
-const CAR_KEY = 'revline:menu-car';
-export const WANT_CAR_KEY = 'revline:want-car';
+const CAR_KEY = 'UzbekRace:menu-car';
+export const WANT_CAR_KEY = 'UzbekRace:want-car';
 
 function savedCar() {
   try { const id = localStorage.getItem(CAR_KEY); if (id && VEHICLE_BY_ID.has(id)) return id; } catch { /* private mode */ }
@@ -71,8 +71,8 @@ export function MainMenu() {
     <div className="menu">
       <div className="menu-left">
         <header className="menu-hero">
-          <div className="brand-mark big">REVLINE</div>
-          <p className="tagline">Street racing across Port Revel. Up to {LIMITS.MAX_PLAYERS} friends, one link, nothing to install.</p>
+          <div className="brand-mark big">UzbekRace</div>
+          <p className="tagline">Street racing across UzbekRace. Up to {LIMITS.MAX_PLAYERS} friends, one link, nothing to install.</p>
         </header>
 
         <section className="panel start-card">
@@ -160,7 +160,7 @@ export function MainMenu() {
           {tab === 'controls' && <ControlsHelp />}
           {tab === 'about' && (
             <div className="about">
-              <p>Revline is an original browser racing game: a fictional coastal city, twelve fictional cars, and real-time multiplayer for up to {LIMITS.MAX_PLAYERS} players hosted from one computer.</p>
+              <p>UzbekRace is an original browser racing game: a fictional coastal city, twelve fictional cars, and real-time multiplayer for up to {LIMITS.MAX_PLAYERS} players hosted from one computer.</p>
               <ul>
                 <li>The city is made by code; textures, sound effects and music were generated for the game. The car bodies are free, openly licensed models of original designs (no real makes or logos) with the game's own paint and plates. Sky lighting, street props and ground photographs come from public CC0 libraries. Credits are below.</li>
                 <li>The server is authoritative: it runs the same physics as your browser, validates purchases and decides race results.</li>
@@ -262,3 +262,5 @@ function CityMap() {
     </div>
   );
 }
+
+

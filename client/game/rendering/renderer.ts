@@ -1,4 +1,4 @@
-// Rendering backend and post-processing.
+﻿// Rendering backend and post-processing.
 //
 // One renderer, two backends: Three.js `WebGPURenderer` drives WebGPU where the browser offers a
 // real adapter and falls back to its own WebGL 2 backend everywhere else (or when the player picks
@@ -626,7 +626,7 @@ export class Renderer {
     // compile would fill a context the frame never uses (see trackContextDepth).
     await this.rendered((this.scenePass as unknown as { renderTarget?: object } | null)?.renderTarget);
     for (let job = this.jobs.shift(); job; job = this.jobs.shift()) {
-      try { await job.run(); } catch (e) { console.warn('[revline] precompile failed', e); }
+      try { await job.run(); } catch (e) { console.warn('[UzbekRace] precompile failed', e); }
       job.done();
     }
     this.compiling = false;
@@ -744,3 +744,5 @@ function grade(ldr: TNode, u: Renderer['u' & keyof Renderer] | Record<string, TN
     return vec4(c3.add(n.sub(0.5).mul(0.01)), 1);
   })();
 }
+
+

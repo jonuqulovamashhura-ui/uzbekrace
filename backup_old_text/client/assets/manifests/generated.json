@@ -1,0 +1,1812 @@
+{
+  "version": 1,
+  "spentUsd": 3.5421,
+  "assets": {
+    "asphalt": {
+      "id": "asphalt",
+      "kind": "texture",
+      "category": "environment",
+      "file": "generated/environment/asphalt.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "Worn city asphalt road surface, fine dark grey aggregate, subtle hairline cracks and faint tyre polish, seamless tileable texture, top-down orthographic photo, flat even diffuse lighting, no shadows, no perspective, no objects, no text, photorealistic, high detail",
+      "params": {
+        "width": 1024,
+        "height": 1024,
+        "outputFormat": "WEBP",
+        "numberResults": 1
+      },
+      "meta": {
+        "metres": 6
+      },
+      "hash": "0d6904dfefa9789a67467442",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 582882,
+      "createdAt": "2026-12-09T16:42:08.525Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "paving": {
+      "id": "paving",
+      "kind": "texture",
+      "category": "environment",
+      "file": "generated/environment/paving.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "Grey concrete pavement slabs for a city sidewalk, square flags with thin joints, light weathering and faint stains, seamless tileable texture, top-down orthographic photo, flat even diffuse lighting, no shadows, no perspective, no objects, no text, photorealistic, high detail",
+      "params": {
+        "width": 1024,
+        "height": 1024,
+        "outputFormat": "WEBP",
+        "numberResults": 1
+      },
+      "meta": {
+        "metres": 4
+      },
+      "hash": "fe2bc3b3820262b216f86bb9",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 424992,
+      "createdAt": "2026-12-09T16:42:11.457Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "grass": {
+      "id": "grass",
+      "kind": "texture",
+      "category": "environment",
+      "file": "generated/environment/grass.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "Short mown park grass, mixed green blades with a few dry patches, seamless tileable texture, top-down orthographic photo, flat even diffuse lighting, no shadows, no perspective, no objects, no text, photorealistic, high detail",
+      "params": {
+        "width": 1024,
+        "height": 1024,
+        "outputFormat": "WEBP",
+        "numberResults": 1
+      },
+      "meta": {
+        "metres": 5
+      },
+      "hash": "834fbd0270eff6773aaba9ce",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 787746,
+      "createdAt": "2026-12-09T16:42:13.094Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "concrete": {
+      "id": "concrete",
+      "kind": "texture",
+      "category": "environment",
+      "file": "generated/environment/concrete.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "Cast concrete wall surface, formwork marks, subtle water streaks, mid grey, seamless tileable texture, top-down orthographic photo, flat even diffuse lighting, no shadows, no perspective, no objects, no text, photorealistic, high detail",
+      "params": {
+        "width": 1024,
+        "height": 1024,
+        "outputFormat": "WEBP",
+        "numberResults": 1
+      },
+      "meta": {
+        "metres": 5
+      },
+      "hash": "09cb179d9af12f58cd9a8e60",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 325546,
+      "createdAt": "2026-12-09T16:42:15.286Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "garage-floor": {
+      "id": "garage-floor",
+      "kind": "texture",
+      "category": "garage",
+      "file": "generated/garage/garage-floor.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "Polished sealed workshop concrete floor, smooth grey with faint trowel swirls, a few tyre scuffs and small oil spots, seamless tileable texture, top-down orthographic photo, flat even diffuse lighting, no shadows, no perspective, no objects, no text, photorealistic, high detail",
+      "params": {
+        "width": 1024,
+        "height": 1024,
+        "outputFormat": "WEBP",
+        "numberResults": 1
+      },
+      "meta": {
+        "metres": 6
+      },
+      "hash": "98347f76f202ad15ca63265e",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 292126,
+      "createdAt": "2026-12-09T16:42:17.117Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "garage-wall": {
+      "id": "garage-wall",
+      "kind": "texture",
+      "category": "garage",
+      "file": "generated/garage/garage-wall.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "Painted concrete blockwork wall, off-white paint over visible block joints, light scuffs, seamless tileable texture, top-down orthographic photo, flat even diffuse lighting, no shadows, no perspective, no objects, no text, photorealistic, high detail",
+      "params": {
+        "width": 1024,
+        "height": 1024,
+        "outputFormat": "WEBP",
+        "numberResults": 1
+      },
+      "meta": {
+        "metres": 4
+      },
+      "hash": "d5215eb058e5fcbe90c0a567",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 302460,
+      "createdAt": "2026-12-09T16:42:20.744Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "impact-light-1": {
+      "id": "impact-light",
+      "kind": "sfx",
+      "category": "audio",
+      "file": "generated/audio/impact-light-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Car bumper light impact, dull plastic and metal thud, close, dry, no music",
+      "params": {
+        "duration_seconds": 1,
+        "prompt_influence": 0.6,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 1
+      },
+      "hash": "ea053ccdfcdaed7daab48c95",
+      "costUsd": 0.012,
+      "costSource": "estimated",
+      "bytes": 17179,
+      "createdAt": "2026-12-09T16:42:22.832Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "impact-light-2": {
+      "id": "impact-light",
+      "kind": "sfx",
+      "category": "audio",
+      "file": "generated/audio/impact-light-2.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Car body panel scrape and knock against a barrier, short, close, dry, no music",
+      "params": {
+        "duration_seconds": 1,
+        "prompt_influence": 0.6,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 1
+      },
+      "hash": "cce68220338e84cf0222abcd",
+      "costUsd": 0.012,
+      "costSource": "estimated",
+      "bytes": 17179,
+      "createdAt": "2026-12-09T16:42:24.659Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "impact-heavy-1": {
+      "id": "impact-heavy",
+      "kind": "sfx",
+      "category": "audio",
+      "file": "generated/audio/impact-heavy-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Heavy car crash, sheet metal crunch and bumper crack, close, dry, no music",
+      "params": {
+        "duration_seconds": 1.6,
+        "prompt_influence": 0.6,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 1.6
+      },
+      "hash": "f4bf5f90c52504681a5c5bff",
+      "costUsd": 0.0192,
+      "costSource": "estimated",
+      "bytes": 26792,
+      "createdAt": "2026-12-09T16:42:26.950Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "impact-heavy-2": {
+      "id": "impact-heavy",
+      "kind": "sfx",
+      "category": "audio",
+      "file": "generated/audio/impact-heavy-2.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Violent car collision, deep metal crunch with debris rattle, close, dry, no music",
+      "params": {
+        "duration_seconds": 1.6,
+        "prompt_influence": 0.6,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 1.6
+      },
+      "hash": "99f5e5e417d997bc716fc34b",
+      "costUsd": 0.0192,
+      "costSource": "estimated",
+      "bytes": 26792,
+      "createdAt": "2026-12-09T16:42:28.541Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "glass-1": {
+      "id": "glass",
+      "kind": "sfx",
+      "category": "audio",
+      "file": "generated/audio/glass-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Car window glass shattering and pieces falling on asphalt, close, dry, no music",
+      "params": {
+        "duration_seconds": 1.4,
+        "prompt_influence": 0.6,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 1.4
+      },
+      "hash": "14bacd853fc274790fe06a3f",
+      "costUsd": 0.0168,
+      "costSource": "estimated",
+      "bytes": 23030,
+      "createdAt": "2026-12-09T16:42:30.533Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "thunder-1": {
+      "id": "thunder",
+      "kind": "sfx",
+      "category": "audio",
+      "file": "generated/audio/thunder-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Distant rolling thunder over a city, low rumble with long tail, no rain, no music",
+      "params": {
+        "duration_seconds": 6,
+        "prompt_influence": 0.5,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 6
+      },
+      "hash": "852ea7776dfb85e4106b8bc3",
+      "costUsd": 0.072,
+      "costSource": "estimated",
+      "bytes": 97009,
+      "createdAt": "2026-12-09T16:42:33.126Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "thunder-2": {
+      "id": "thunder",
+      "kind": "sfx",
+      "category": "audio",
+      "file": "generated/audio/thunder-2.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Thunder crack then a deep rolling rumble fading away, outdoors, no music",
+      "params": {
+        "duration_seconds": 5,
+        "prompt_influence": 0.5,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 5
+      },
+      "hash": "9458c6b4e205382de3a99d52",
+      "costUsd": 0.06,
+      "costSource": "estimated",
+      "bytes": 81127,
+      "createdAt": "2026-12-09T16:42:35.073Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "rain-1": {
+      "id": "rain",
+      "kind": "sfx",
+      "category": "audio",
+      "file": "generated/audio/rain-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Steady heavy rain on a city street and car roof, constant, no thunder, no voices, no music",
+      "params": {
+        "duration_seconds": 12,
+        "prompt_influence": 0.5,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 12
+      },
+      "hash": "1a2b5fb2dab4f27c7e94bf2d",
+      "costUsd": 0.144,
+      "costSource": "estimated",
+      "bytes": 193140,
+      "createdAt": "2026-12-09T16:42:37.459Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "city-1": {
+      "id": "city",
+      "kind": "sfx",
+      "category": "audio",
+      "file": "generated/audio/city-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Distant city ambience at street level, far traffic hum, faint wind between buildings, no voices, no sirens, no music",
+      "params": {
+        "duration_seconds": 14,
+        "prompt_influence": 0.4,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 14
+      },
+      "hash": "006575cf5f49ebfb1ea26ff3",
+      "costUsd": 0.168,
+      "costSource": "estimated",
+      "bytes": 224905,
+      "createdAt": "2026-12-09T16:42:40.014Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "garage-1": {
+      "id": "garage",
+      "kind": "sfx",
+      "category": "audio",
+      "file": "generated/audio/garage-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Quiet car workshop room tone, fluorescent light hum, faint air compressor in the next room, occasional soft metal tick, no voices, no music",
+      "params": {
+        "duration_seconds": 12,
+        "prompt_influence": 0.4,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 12
+      },
+      "hash": "bfdba1d983e93c36adaef3d0",
+      "costUsd": 0.144,
+      "costSource": "estimated",
+      "bytes": 193140,
+      "createdAt": "2026-12-09T16:42:42.738Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "wrench-1": {
+      "id": "wrench",
+      "kind": "sfx",
+      "category": "audio",
+      "file": "generated/audio/wrench-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Pneumatic impact wrench short burst tightening a wheel nut, workshop, close, no music",
+      "params": {
+        "duration_seconds": 1.5,
+        "prompt_influence": 0.6,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 1.5
+      },
+      "hash": "8d6e2ce3c57cdb16bde5951f",
+      "costUsd": 0.018,
+      "costSource": "estimated",
+      "bytes": 24702,
+      "createdAt": "2026-12-09T16:42:44.574Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "ref-sports": {
+      "id": "ref-sports",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-sports.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "Modern two-door sports coupe, low and wide, long bonnet, cab set back, fastback roofline, short rear deck with a subtle lip, large wheels, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1
+      },
+      "meta": {},
+      "hash": "53e96633ee1c943b30b36de6",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 72002,
+      "createdAt": "2026-12-09T16:50:03.077Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-hatch": {
+      "id": "ref-hatch",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-hatch.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "Modern five-door performance hot hatchback, compact, short bonnet, upright tailgate with a roof spoiler, flared arches, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1
+      },
+      "meta": {},
+      "hash": "eb46bf64b75cd97e832f3f63",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 90206,
+      "createdAt": "2026-12-09T16:50:04.873Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-muscle": {
+      "id": "ref-muscle",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-muscle.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "Classic late-1960s style American muscle car coupe, long flat bonnet with a bulge, short boot, wide rectangular grille with round headlights, chrome bumpers, pillarless hardtop, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1
+      },
+      "meta": {},
+      "hash": "0d7145cf947657d7ea2e81f0",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 79288,
+      "createdAt": "2026-12-09T16:50:07.187Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "gen-sports": {
+      "id": "gen-sports",
+      "kind": "model3d",
+      "category": "vehicles",
+      "file": ".cache/assets/src/generated3d/gen-sports.glb",
+      "source": "runware",
+      "model": "microsoft:trellis-2@4b",
+      "prompt": "",
+      "params": {
+        "settings": {
+          "resolution": 1024,
+          "textureSize": 2048,
+          "decimationTarget": 150000
+        }
+      },
+      "meta": {},
+      "hash": "59ed4bf2c812057d2dc5faa0",
+      "costUsd": 0.0402,
+      "costSource": "reported",
+      "bytes": 7244004,
+      "createdAt": "2026-12-09T16:50:47.124Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use.",
+      "reference": "ref-sports"
+    },
+    "gen-sports-hi": {
+      "id": "gen-sports-hi",
+      "kind": "model3d",
+      "category": "vehicles",
+      "file": ".cache/assets/src/generated3d/gen-sports-hi.glb",
+      "source": "runware",
+      "model": "microsoft:trellis-2@4b",
+      "prompt": "",
+      "params": {
+        "settings": {
+          "resolution": 1536,
+          "textureSize": 2048,
+          "decimationTarget": 300000
+        }
+      },
+      "meta": {},
+      "hash": "b95058f19e8a3b7a93a784fa",
+      "costUsd": 0.0759,
+      "costSource": "reported",
+      "bytes": 13000912,
+      "createdAt": "2026-12-09T16:53:28.505Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use.",
+      "reference": "ref-sports"
+    },
+    "gen-hatch": {
+      "id": "gen-hatch",
+      "kind": "model3d",
+      "category": "vehicles",
+      "file": ".cache/assets/src/generated3d/gen-hatch.glb",
+      "source": "runware",
+      "model": "microsoft:trellis-2@4b",
+      "prompt": "",
+      "params": {
+        "settings": {
+          "resolution": 1536,
+          "textureSize": 2048,
+          "decimationTarget": 300000
+        }
+      },
+      "meta": {},
+      "hash": "d329a4af18fcebc0baefca7f",
+      "costUsd": 0.0937,
+      "costSource": "reported",
+      "bytes": 12569416,
+      "createdAt": "2026-12-09T17:04:18.954Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use.",
+      "reference": "ref-hatch-37"
+    },
+    "gen-muscle": {
+      "id": "gen-muscle",
+      "kind": "model3d",
+      "category": "vehicles",
+      "file": ".cache/assets/src/generated3d/gen-muscle.glb",
+      "source": "runware",
+      "model": "microsoft:trellis-2@4b",
+      "prompt": "",
+      "params": {
+        "settings": {
+          "resolution": 1536,
+          "textureSize": 2048,
+          "decimationTarget": 300000
+        }
+      },
+      "meta": {},
+      "hash": "3de6f2c6f04ee1e88e9ff27a",
+      "costUsd": 0.0729,
+      "costSource": "reported",
+      "bytes": 12675616,
+      "createdAt": "2026-12-09T16:55:57.559Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use.",
+      "reference": "ref-muscle"
+    },
+    "ref-hatch-11": {
+      "id": "ref-hatch-11",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-hatch-11.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single modern five-door performance hot hatchback car, only one car in the image, compact European hot hatch proportions, short bonnet, steep tailgate with roof spoiler, wide flared wheel arches, plain smooth grille with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 11
+      },
+      "meta": {},
+      "hash": "6e490d0d0d54d04f06c3f846",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 90192,
+      "createdAt": "2026-12-09T17:02:25.936Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-hatch-23": {
+      "id": "ref-hatch-23",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-hatch-23.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single modern five-door performance hot hatchback car, only one car in the image, compact European hot hatch proportions, short bonnet, steep tailgate with roof spoiler, wide flared wheel arches, plain smooth grille with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 23
+      },
+      "meta": {},
+      "hash": "3c0eef66af7f828baa8807c4",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 76548,
+      "createdAt": "2026-12-09T17:02:27.509Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-hatch-37": {
+      "id": "ref-hatch-37",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-hatch-37.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single modern five-door performance hot hatchback car, only one car in the image, compact European hot hatch proportions, short bonnet, steep tailgate with roof spoiler, wide flared wheel arches, plain smooth grille with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 37
+      },
+      "meta": {},
+      "hash": "4221daee50436e875561c033",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 86200,
+      "createdAt": "2026-12-09T17:02:29.055Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-compact-5": {
+      "id": "ref-compact-5",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-compact-5.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single small modern three-door city car, only one car in the image, very short overhangs, tall rounded cabin, short sloping bonnet, cheeky round-cornered headlamps, small rear roof spoiler, compact 3.8 metre proportions, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 5
+      },
+      "meta": {},
+      "hash": "3065e7149e29faae2626540e",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 66294,
+      "createdAt": "2026-12-09T17:17:55.347Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-compact-19": {
+      "id": "ref-compact-19",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-compact-19.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single small modern three-door city car, only one car in the image, very short overhangs, tall rounded cabin, short sloping bonnet, cheeky round-cornered headlamps, small rear roof spoiler, compact 3.8 metre proportions, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 19
+      },
+      "meta": {},
+      "hash": "337ee84a312e05afb48a5add",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 68740,
+      "createdAt": "2026-12-09T17:17:56.957Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-exec-5": {
+      "id": "ref-exec-5",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-exec-5.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single large modern four-door executive sports saloon, only one car in the image, long bonnet, sleek coupe-like roofline, short boot with an integrated lip, slim LED headlamps, wide low stance, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 5
+      },
+      "meta": {},
+      "hash": "44a906d76a1b6a953365f013",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 75560,
+      "createdAt": "2026-12-09T17:17:58.339Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-exec-19": {
+      "id": "ref-exec-19",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-exec-19.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single large modern four-door executive sports saloon, only one car in the image, long bonnet, sleek coupe-like roofline, short boot with an integrated lip, slim LED headlamps, wide low stance, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 19
+      },
+      "meta": {},
+      "hash": "a7971dfce4adace5f719433b",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 70704,
+      "createdAt": "2026-12-09T17:18:00.997Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-rally-5": {
+      "id": "ref-rally-5",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-rally-5.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single modern four-door compact sports sedan with a tall rear wing, only one car in the image, rally-inspired, bonnet scoop, flared arches, aggressive front bumper with large intakes, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 5
+      },
+      "meta": {},
+      "hash": "a89c0a141720090902e0fed4",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 89340,
+      "createdAt": "2026-12-09T17:18:02.535Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-rally-19": {
+      "id": "ref-rally-19",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-rally-19.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single modern four-door compact sports sedan with a tall rear wing, only one car in the image, rally-inspired, bonnet scoop, flared arches, aggressive front bumper with large intakes, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 19
+      },
+      "meta": {},
+      "hash": "ac71f2e2060d7fb9b17749ba",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 80162,
+      "createdAt": "2026-12-09T17:18:05.872Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-brute-5": {
+      "id": "ref-brute-5",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-brute-5.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single modern American muscle coupe, only one car in the image, long bonnet with a power bulge, upright blunt nose with a wide grille, short boot, aggressive wide stance, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 5
+      },
+      "meta": {},
+      "hash": "7b89e4900b84228442e45cec",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 78358,
+      "createdAt": "2026-12-09T17:18:07.561Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-brute-19": {
+      "id": "ref-brute-19",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-brute-19.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single modern American muscle coupe, only one car in the image, long bonnet with a power bulge, upright blunt nose with a wide grille, short boot, aggressive wide stance, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 19
+      },
+      "meta": {},
+      "hash": "2342926e23638b2582a2750d",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 69812,
+      "createdAt": "2026-12-09T17:18:10.573Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-suv-5": {
+      "id": "ref-suv-5",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-suv-5.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single modern mid-size performance SUV, only one car in the image, tall boxy body, high ground clearance, roof rails, chunky wheel arch cladding, upright tailgate, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 5
+      },
+      "meta": {},
+      "hash": "1ed92a10c92e3a35aa825ce2",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 80440,
+      "createdAt": "2026-12-09T17:18:12.262Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-suv-19": {
+      "id": "ref-suv-19",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-suv-19.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single modern mid-size performance SUV, only one car in the image, tall boxy body, high ground clearance, roof rails, chunky wheel arch cladding, upright tailgate, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 19
+      },
+      "meta": {},
+      "hash": "149fdad4cf6da31f3ef68276",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 79188,
+      "createdAt": "2026-12-09T17:18:15.126Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-drift-5": {
+      "id": "ref-drift-5",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-drift-5.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single 1990s-style compact rear-drive two-door coupe, only one car in the image, low wedge nose with slim rectangular headlamps, long bonnet, notchback boot with a rear wing, fictional design, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 5
+      },
+      "meta": {},
+      "hash": "11d0cd23669b4a604d21f553",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 76510,
+      "createdAt": "2026-12-09T17:18:17.807Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-drift-19": {
+      "id": "ref-drift-19",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-drift-19.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single 1990s-style compact rear-drive two-door coupe, only one car in the image, low wedge nose with slim rectangular headlamps, long bonnet, notchback boot with a rear wing, fictional design, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 19
+      },
+      "meta": {},
+      "hash": "f4d678a8d71d68ccf530bb24",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 68392,
+      "createdAt": "2026-12-09T17:18:21.545Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-gt60-5": {
+      "id": "ref-gt60-5",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-gt60-5.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single 1960s-style Italian grand tourer coupe, only one car in the image, long curvaceous bonnet, round covered headlamps, oval grille opening, small cabin set far back, chrome bumpers, wire-spoke-look wheels, fictional design, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 5
+      },
+      "meta": {},
+      "hash": "513b81c1d0b69f0b6cb5d07a",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 84590,
+      "createdAt": "2026-12-09T17:18:24.146Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-gt60-19": {
+      "id": "ref-gt60-19",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-gt60-19.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single 1960s-style Italian grand tourer coupe, only one car in the image, long curvaceous bonnet, round covered headlamps, oval grille opening, small cabin set far back, chrome bumpers, wire-spoke-look wheels, fictional design, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 19
+      },
+      "meta": {},
+      "hash": "9c034db2b5cfc23ad6ebb195",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 79092,
+      "createdAt": "2026-12-09T17:18:25.943Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-coupe70-5": {
+      "id": "ref-coupe70-5",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-coupe70-5.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single 1970s-style European two-door coupe, only one car in the image, crisp straight lines, long flat bonnet, quad round headlamps in a full-width grille, thin chrome bumpers, fastback rear, fictional design, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 5
+      },
+      "meta": {},
+      "hash": "5294453503e3820295d75e26",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 84288,
+      "createdAt": "2026-12-09T17:18:29.022Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "ref-coupe70-19": {
+      "id": "ref-coupe70-19",
+      "kind": "image",
+      "category": "vehicles/ref",
+      "file": "generated/vehicles/ref/ref-coupe70-19.webp",
+      "source": "runware",
+      "model": "runware:400@2",
+      "prompt": "A single 1970s-style European two-door coupe, only one car in the image, crisp straight lines, long flat bonnet, quad round headlamps in a full-width grille, thin chrome bumpers, fastback rear, fictional design, plain smooth surfaces with no emblem, front three-quarter view from slightly above, entire car fully in frame with margin, isolated on a plain seamless light grey studio background, soft even diffuse studio lighting, satin vivid pure green paint (chroma green) on every body panel, dark tinted windows, black tyres with silver alloy wheels, no badges, no logos, no text, no number plate text, no people, original fictional design, photorealistic product render, sharp focus",
+      "params": {
+        "width": 1344,
+        "height": 768,
+        "outputFormat": "WEBP",
+        "numberResults": 1,
+        "seed": 19
+      },
+      "meta": {},
+      "hash": "e6a03da152278970d4ae90b5",
+      "costUsd": 0.0013,
+      "costSource": "reported",
+      "bytes": 82838,
+      "createdAt": "2026-12-09T17:18:30.503Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "gen-compact": {
+      "id": "gen-compact",
+      "kind": "model3d",
+      "category": "vehicles",
+      "file": ".cache/assets/src/generated3d/gen-compact.glb",
+      "source": "runware",
+      "model": "microsoft:trellis-2@4b",
+      "prompt": "",
+      "params": {
+        "settings": {
+          "resolution": 1536,
+          "textureSize": 2048,
+          "decimationTarget": 300000
+        }
+      },
+      "reference": "ref-compact-5",
+      "meta": {},
+      "hash": "3ae744a0c3d494e1a8a5a1c9",
+      "costUsd": 0.1012,
+      "costSource": "reported",
+      "bytes": 13268920,
+      "createdAt": "2026-12-09T17:20:01.225Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "gen-exec": {
+      "id": "gen-exec",
+      "kind": "model3d",
+      "category": "vehicles",
+      "file": ".cache/assets/src/generated3d/gen-exec.glb",
+      "source": "runware",
+      "model": "microsoft:trellis-2@4b",
+      "prompt": "",
+      "params": {
+        "settings": {
+          "resolution": 1536,
+          "textureSize": 2048,
+          "decimationTarget": 300000
+        }
+      },
+      "reference": "ref-exec-5",
+      "meta": {},
+      "hash": "c4e1acbf34163c7e8ad25290",
+      "costUsd": 0.0774,
+      "costSource": "reported",
+      "bytes": 13437156,
+      "createdAt": "2026-12-09T17:20:59.063Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "gen-rally": {
+      "id": "gen-rally",
+      "kind": "model3d",
+      "category": "vehicles",
+      "file": ".cache/assets/src/generated3d/gen-rally.glb",
+      "source": "runware",
+      "model": "microsoft:trellis-2@4b",
+      "prompt": "",
+      "params": {
+        "settings": {
+          "resolution": 1536,
+          "textureSize": 2048,
+          "decimationTarget": 300000
+        }
+      },
+      "reference": "ref-rally-19",
+      "meta": {},
+      "hash": "5637c651e14b271fc8fc1839",
+      "costUsd": 0.0789,
+      "costSource": "reported",
+      "bytes": 13123204,
+      "createdAt": "2026-12-09T17:22:00.587Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "gen-brute": {
+      "id": "gen-brute",
+      "kind": "model3d",
+      "category": "vehicles",
+      "file": ".cache/assets/src/generated3d/gen-brute.glb",
+      "source": "runware",
+      "model": "microsoft:trellis-2@4b",
+      "prompt": "",
+      "params": {
+        "settings": {
+          "resolution": 1536,
+          "textureSize": 2048,
+          "decimationTarget": 300000
+        }
+      },
+      "reference": "ref-brute-5",
+      "meta": {},
+      "hash": "ee6cd003cad28911f4b5347f",
+      "costUsd": 0.0714,
+      "costSource": "reported",
+      "bytes": 12626480,
+      "createdAt": "2026-12-09T17:22:57.202Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "gen-suv": {
+      "id": "gen-suv",
+      "kind": "model3d",
+      "category": "vehicles",
+      "file": ".cache/assets/src/generated3d/gen-suv.glb",
+      "source": "runware",
+      "model": "microsoft:trellis-2@4b",
+      "prompt": "",
+      "params": {
+        "settings": {
+          "resolution": 1536,
+          "textureSize": 2048,
+          "decimationTarget": 300000
+        }
+      },
+      "reference": "ref-suv-19",
+      "meta": {},
+      "hash": "ab836c3a1517228a17eb3691",
+      "costUsd": 0.0833,
+      "costSource": "reported",
+      "bytes": 13400468,
+      "createdAt": "2026-12-09T17:23:58.800Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "gen-drift": {
+      "id": "gen-drift",
+      "kind": "model3d",
+      "category": "vehicles",
+      "file": ".cache/assets/src/generated3d/gen-drift.glb",
+      "source": "runware",
+      "model": "microsoft:trellis-2@4b",
+      "prompt": "",
+      "params": {
+        "settings": {
+          "resolution": 1536,
+          "textureSize": 2048,
+          "decimationTarget": 300000
+        }
+      },
+      "reference": "ref-drift-5",
+      "meta": {},
+      "hash": "97a08a1cc31cc4b0201504a7",
+      "costUsd": 0.0729,
+      "costSource": "reported",
+      "bytes": 13318236,
+      "createdAt": "2026-12-09T17:24:57.043Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "gen-gt60": {
+      "id": "gen-gt60",
+      "kind": "model3d",
+      "category": "vehicles",
+      "file": ".cache/assets/src/generated3d/gen-gt60.glb",
+      "source": "runware",
+      "model": "microsoft:trellis-2@4b",
+      "prompt": "",
+      "params": {
+        "settings": {
+          "resolution": 1536,
+          "textureSize": 2048,
+          "decimationTarget": 300000
+        }
+      },
+      "reference": "ref-gt60-19",
+      "meta": {},
+      "hash": "8357df0c2600b419786e04bf",
+      "costUsd": 0.0863,
+      "costSource": "reported",
+      "bytes": 13299036,
+      "createdAt": "2026-12-09T17:26:02.636Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "gen-coupe70": {
+      "id": "gen-coupe70",
+      "kind": "model3d",
+      "category": "vehicles",
+      "file": ".cache/assets/src/generated3d/gen-coupe70.glb",
+      "source": "runware",
+      "model": "microsoft:trellis-2@4b",
+      "prompt": "",
+      "params": {
+        "settings": {
+          "resolution": 1536,
+          "textureSize": 2048,
+          "decimationTarget": 300000
+        }
+      },
+      "reference": "ref-coupe70-19",
+      "meta": {},
+      "hash": "41b8a9527bfb9a63f2bc306b",
+      "costUsd": 0.0789,
+      "costSource": "reported",
+      "bytes": 12897256,
+      "createdAt": "2026-12-09T17:27:03.877Z",
+      "licence": "Generated with Runware for this project. Output is owned by the account holder under the Runware terms of service; check the terms of the chosen model before commercial use."
+    },
+    "engine-i4-idle-1": {
+      "id": "engine-i4-idle",
+      "kind": "sfx",
+      "category": "audio/engine",
+      "file": "generated/audio/engine/engine-i4-idle-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "turbocharged inline four-cylinder sports hatchback engine, raspy and buzzy, sport exhaust, idling at a steady 900 rpm, recorded from behind the car near the exhaust, constant engine speed, no revving, no other sounds, no music",
+      "params": {
+        "duration_seconds": 4,
+        "prompt_influence": 0.75,
+        "output_format": "mp3_44100_128",
+        "loop": true,
+        "model_id": "eleven_text_to_sound_v2"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 4
+      },
+      "hash": "05337abb71be8ac64cc423ad",
+      "costUsd": 0.048,
+      "costSource": "estimated",
+      "bytes": 65244,
+      "createdAt": "2026-12-10T17:46:08.375Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "engine-i4-low-1": {
+      "id": "engine-i4-low",
+      "kind": "sfx",
+      "category": "audio/engine",
+      "file": "generated/audio/engine/engine-i4-low-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "turbocharged inline four-cylinder sports hatchback engine, raspy and buzzy, sport exhaust, held at a constant 2500 rpm under part throttle load, recorded from behind the car, steady engine speed, no gear changes, no tyre noise, no music",
+      "params": {
+        "duration_seconds": 4,
+        "prompt_influence": 0.75,
+        "output_format": "mp3_44100_128",
+        "loop": true,
+        "model_id": "eleven_text_to_sound_v2"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 4
+      },
+      "hash": "6456bb781bc163903237d508",
+      "costUsd": 0.048,
+      "costSource": "estimated",
+      "bytes": 65244,
+      "createdAt": "2026-12-10T17:46:11.273Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "engine-i4-high-1": {
+      "id": "engine-i4-high",
+      "kind": "sfx",
+      "category": "audio/engine",
+      "file": "generated/audio/engine/engine-i4-high-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "turbocharged inline four-cylinder sports hatchback engine, raspy and buzzy, sport exhaust, held at a constant 6000 rpm at full throttle, loud and aggressive, recorded from behind the car, steady engine speed, no gear changes, no tyre noise, no music",
+      "params": {
+        "duration_seconds": 4,
+        "prompt_influence": 0.75,
+        "output_format": "mp3_44100_128",
+        "loop": true,
+        "model_id": "eleven_text_to_sound_v2"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 4
+      },
+      "hash": "3c12f6d7aaba7beaf51074c8",
+      "costUsd": 0.048,
+      "costSource": "estimated",
+      "bytes": 65244,
+      "createdAt": "2026-12-10T17:46:14.489Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "engine-i4-off-1": {
+      "id": "engine-i4-off",
+      "kind": "sfx",
+      "category": "audio/engine",
+      "file": "generated/audio/engine/engine-i4-off-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "turbocharged inline four-cylinder sports hatchback engine, raspy and buzzy, sport exhaust, coasting off throttle at a steady 4000 rpm, engine braking with exhaust burble and light crackle, recorded from behind the car, steady engine speed, no music",
+      "params": {
+        "duration_seconds": 4,
+        "prompt_influence": 0.75,
+        "output_format": "mp3_44100_128",
+        "loop": true,
+        "model_id": "eleven_text_to_sound_v2"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 4
+      },
+      "hash": "8db7ca7d74138036442ef9a6",
+      "costUsd": 0.048,
+      "costSource": "estimated",
+      "bytes": 65244,
+      "createdAt": "2026-12-10T17:46:17.743Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "engine-v6-idle-1": {
+      "id": "engine-v6-idle",
+      "kind": "sfx",
+      "category": "audio/engine",
+      "file": "generated/audio/engine/engine-v6-idle-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "naturally aspirated V6 sports coupe engine, smooth and howling, sport exhaust, idling at a steady 900 rpm, recorded from behind the car near the exhaust, constant engine speed, no revving, no other sounds, no music",
+      "params": {
+        "duration_seconds": 4,
+        "prompt_influence": 0.75,
+        "output_format": "mp3_44100_128",
+        "loop": true,
+        "model_id": "eleven_text_to_sound_v2"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 4
+      },
+      "hash": "dc20d31b3618d2fbae71e781",
+      "costUsd": 0.048,
+      "costSource": "estimated",
+      "bytes": 65244,
+      "createdAt": "2026-12-10T17:46:20.950Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "engine-v6-low-1": {
+      "id": "engine-v6-low",
+      "kind": "sfx",
+      "category": "audio/engine",
+      "file": "generated/audio/engine/engine-v6-low-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "naturally aspirated V6 sports coupe engine, smooth and howling, sport exhaust, held at a constant 2500 rpm under part throttle load, recorded from behind the car, steady engine speed, no gear changes, no tyre noise, no music",
+      "params": {
+        "duration_seconds": 4,
+        "prompt_influence": 0.75,
+        "output_format": "mp3_44100_128",
+        "loop": true,
+        "model_id": "eleven_text_to_sound_v2"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 4
+      },
+      "hash": "38bfb2dd45db31e2091165c4",
+      "costUsd": 0.048,
+      "costSource": "estimated",
+      "bytes": 65244,
+      "createdAt": "2026-12-10T17:46:24.215Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "engine-v6-high-1": {
+      "id": "engine-v6-high",
+      "kind": "sfx",
+      "category": "audio/engine",
+      "file": "generated/audio/engine/engine-v6-high-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "naturally aspirated V6 sports coupe engine, smooth and howling, sport exhaust, held at a constant 6000 rpm at full throttle, loud and aggressive, recorded from behind the car, steady engine speed, no gear changes, no tyre noise, no music",
+      "params": {
+        "duration_seconds": 4,
+        "prompt_influence": 0.75,
+        "output_format": "mp3_44100_128",
+        "loop": true,
+        "model_id": "eleven_text_to_sound_v2"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 4
+      },
+      "hash": "2b33fbf7f93ff018f68c3cf2",
+      "costUsd": 0.048,
+      "costSource": "estimated",
+      "bytes": 65244,
+      "createdAt": "2026-12-10T17:46:27.661Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "engine-v6-off-1": {
+      "id": "engine-v6-off",
+      "kind": "sfx",
+      "category": "audio/engine",
+      "file": "generated/audio/engine/engine-v6-off-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "naturally aspirated V6 sports coupe engine, smooth and howling, sport exhaust, coasting off throttle at a steady 4000 rpm, engine braking with exhaust burble and light crackle, recorded from behind the car, steady engine speed, no music",
+      "params": {
+        "duration_seconds": 4,
+        "prompt_influence": 0.75,
+        "output_format": "mp3_44100_128",
+        "loop": true,
+        "model_id": "eleven_text_to_sound_v2"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 4
+      },
+      "hash": "790086373964f60edab1ae3f",
+      "costUsd": 0.048,
+      "costSource": "estimated",
+      "bytes": 65244,
+      "createdAt": "2026-12-10T17:46:30.678Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "engine-v8-idle-1": {
+      "id": "engine-v8-idle",
+      "kind": "sfx",
+      "category": "audio/engine",
+      "file": "generated/audio/engine/engine-v8-idle-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "big American V8 muscle car engine, deep burbling rumble, loud exhaust, idling at a steady 900 rpm, recorded from behind the car near the exhaust, constant engine speed, no revving, no other sounds, no music",
+      "params": {
+        "duration_seconds": 4,
+        "prompt_influence": 0.75,
+        "output_format": "mp3_44100_128",
+        "loop": true,
+        "model_id": "eleven_text_to_sound_v2"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 4
+      },
+      "hash": "7e8e35623e6f42417f8ae589",
+      "costUsd": 0.048,
+      "costSource": "estimated",
+      "bytes": 65244,
+      "createdAt": "2026-12-10T17:46:33.840Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "engine-v8-low-1": {
+      "id": "engine-v8-low",
+      "kind": "sfx",
+      "category": "audio/engine",
+      "file": "generated/audio/engine/engine-v8-low-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "big American V8 muscle car engine, deep burbling rumble, loud exhaust, held at a constant 2500 rpm under part throttle load, recorded from behind the car, steady engine speed, no gear changes, no tyre noise, no music",
+      "params": {
+        "duration_seconds": 4,
+        "prompt_influence": 0.75,
+        "output_format": "mp3_44100_128",
+        "loop": true,
+        "model_id": "eleven_text_to_sound_v2"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 4
+      },
+      "hash": "c84dc5bf3982890be1be58f9",
+      "costUsd": 0.048,
+      "costSource": "estimated",
+      "bytes": 65244,
+      "createdAt": "2026-12-10T17:46:36.935Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "engine-v8-high-1": {
+      "id": "engine-v8-high",
+      "kind": "sfx",
+      "category": "audio/engine",
+      "file": "generated/audio/engine/engine-v8-high-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "American V8 engine on a dyno held perfectly steady at 6500 rpm, full throttle, one continuous sustained high-pitched howl with a metallic rasp, the same pitch and loudness from start to end, no revving up or down, no pulses, no gear changes, no low rumble, no tyre noise, no music",
+      "params": {
+        "duration_seconds": 4,
+        "prompt_influence": 0.75,
+        "output_format": "mp3_44100_128",
+        "loop": true,
+        "model_id": "eleven_text_to_sound_v2"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 4
+      },
+      "hash": "aa26f1f4ee73c3adab24f3aa",
+      "costUsd": 0.048,
+      "costSource": "estimated",
+      "bytes": 65244,
+      "createdAt": "2026-12-10T18:04:56.198Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "engine-v8-off-1": {
+      "id": "engine-v8-off",
+      "kind": "sfx",
+      "category": "audio/engine",
+      "file": "generated/audio/engine/engine-v8-off-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "big American V8 muscle car engine, deep burbling rumble, loud exhaust, coasting off throttle at a steady 4000 rpm, engine braking with exhaust burble and light crackle, recorded from behind the car, steady engine speed, no music",
+      "params": {
+        "duration_seconds": 4,
+        "prompt_influence": 0.75,
+        "output_format": "mp3_44100_128",
+        "loop": true,
+        "model_id": "eleven_text_to_sound_v2"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 4
+      },
+      "hash": "794ed81f5102dcf9e8c3d7b9",
+      "costUsd": 0.048,
+      "costSource": "estimated",
+      "bytes": 65244,
+      "createdAt": "2026-12-10T17:46:42.441Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "skid-1": {
+      "id": "skid",
+      "kind": "sfx",
+      "category": "audio/car",
+      "file": "generated/audio/car/skid-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Car tyres skidding and squealing on dry asphalt, continuous steady screech, no engine, no music",
+      "params": {
+        "duration_seconds": 4,
+        "prompt_influence": 0.7,
+        "output_format": "mp3_44100_128",
+        "loop": true,
+        "model_id": "eleven_text_to_sound_v2"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 4
+      },
+      "hash": "0ae2f8149469514e79375ed2",
+      "costUsd": 0.048,
+      "costSource": "estimated",
+      "bytes": 65244,
+      "createdAt": "2026-12-10T17:46:45.651Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "nitro-1": {
+      "id": "nitro",
+      "kind": "sfx",
+      "category": "audio/car",
+      "file": "generated/audio/car/nitro-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Nitrous oxide injection, steady high-pressure gas rush and hiss, continuous, no engine, no music",
+      "params": {
+        "duration_seconds": 4,
+        "prompt_influence": 0.7,
+        "output_format": "mp3_44100_128",
+        "loop": true,
+        "model_id": "eleven_text_to_sound_v2"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 4
+      },
+      "hash": "11f389c30afc9b02958dd597",
+      "costUsd": 0.048,
+      "costSource": "estimated",
+      "bytes": 65244,
+      "createdAt": "2026-12-10T17:46:48.878Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "blowoff-1": {
+      "id": "blowoff",
+      "kind": "sfx",
+      "category": "audio/car",
+      "file": "generated/audio/car/blowoff-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Turbocharger blow-off valve release, one sharp pressurised air psssh, close, dry, no engine, no music",
+      "params": {
+        "duration_seconds": 1.2,
+        "prompt_influence": 0.7,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 1.2
+      },
+      "hash": "4cd3f3844fde1e8e948568ca",
+      "costUsd": 0.0144,
+      "costSource": "estimated",
+      "bytes": 20105,
+      "createdAt": "2026-12-10T17:46:50.586Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "blowoff-2": {
+      "id": "blowoff",
+      "kind": "sfx",
+      "category": "audio/car",
+      "file": "generated/audio/car/blowoff-2.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Turbocharger compressor surge flutter when lifting off the throttle, fast chattering whoosh, close, no music",
+      "params": {
+        "duration_seconds": 1.2,
+        "prompt_influence": 0.7,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 1.2
+      },
+      "hash": "5766b5e18bd0f4dc1f1b39ba",
+      "costUsd": 0.0144,
+      "costSource": "estimated",
+      "bytes": 20105,
+      "createdAt": "2026-12-10T17:46:53.191Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "backfire-1": {
+      "id": "backfire",
+      "kind": "sfx",
+      "category": "audio/car",
+      "file": "generated/audio/car/backfire-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Car exhaust backfire on deceleration, two or three sharp loud pops and crackles, close, outdoors, no music",
+      "params": {
+        "duration_seconds": 1.2,
+        "prompt_influence": 0.7,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 1.2
+      },
+      "hash": "dc6689e0e4d10ce12e757166",
+      "costUsd": 0.0144,
+      "costSource": "estimated",
+      "bytes": 20105,
+      "createdAt": "2026-12-10T17:46:55.086Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "backfire-2": {
+      "id": "backfire",
+      "kind": "sfx",
+      "category": "audio/car",
+      "file": "generated/audio/car/backfire-2.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Single loud car exhaust backfire bang with a short crackle tail, outdoors, no music",
+      "params": {
+        "duration_seconds": 1.2,
+        "prompt_influence": 0.7,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 1.2
+      },
+      "hash": "cbaf83106e13a699c98e8b77",
+      "costUsd": 0.0144,
+      "costSource": "estimated",
+      "bytes": 20105,
+      "createdAt": "2026-12-10T17:46:59.847Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "shift-1": {
+      "id": "shift",
+      "kind": "sfx",
+      "category": "audio/car",
+      "file": "generated/audio/car/shift-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Manual car gearbox gear change clunk, short mechanical click and thunk, close, no engine, no music",
+      "params": {
+        "duration_seconds": 0.8,
+        "prompt_influence": 0.7,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 0.8
+      },
+      "hash": "9a5d4054fbdc4496dcdb9ce2",
+      "costUsd": 0.0096,
+      "costSource": "estimated",
+      "bytes": 13835,
+      "createdAt": "2026-12-10T17:47:01.998Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "engine-start-1": {
+      "id": "engine-start",
+      "kind": "sfx",
+      "category": "audio/car",
+      "file": "generated/audio/car/engine-start-1.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "Sports car engine start, short starter motor crank then the engine catches with a rev and settles to idle, close, no music",
+      "params": {
+        "duration_seconds": 2.5,
+        "prompt_influence": 0.6,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 2.5
+      },
+      "hash": "90c283eb02c94f3931a6a04b",
+      "costUsd": 0.03,
+      "costSource": "estimated",
+      "bytes": 40585,
+      "createdAt": "2026-12-10T17:47:03.968Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "engine-start-2": {
+      "id": "engine-start",
+      "kind": "sfx",
+      "category": "audio/car",
+      "file": "generated/audio/car/engine-start-2.mp3",
+      "source": "elevenlabs",
+      "model": "sound-generation",
+      "prompt": "V8 muscle car engine starting, starter whine then a loud rumbling catch and blip, settles to idle, no music",
+      "params": {
+        "duration_seconds": 2.5,
+        "prompt_influence": 0.6,
+        "output_format": "mp3_44100_128"
+      },
+      "meta": {
+        "loop": false,
+        "seconds": 2.5
+      },
+      "hash": "276580c0d1805a6a556355a2",
+      "costUsd": 0.03,
+      "costSource": "estimated",
+      "bytes": 40585,
+      "createdAt": "2026-12-10T17:47:05.582Z",
+      "licence": "Generated with ElevenLabs sound effects for this project. Commercial use requires a paid ElevenLabs plan; free-plan output needs attribution."
+    },
+    "music-menu-1": {
+      "id": "music-menu",
+      "kind": "music",
+      "category": "audio/music",
+      "file": "generated/audio/music/music-menu-1.mp3",
+      "source": "elevenlabs",
+      "model": "music_v1",
+      "prompt": "Instrumental night-drive synthwave for a street racing game menu and garage, 100 BPM, warm analog synth pads, pulsing bass, gated drums, moody city lights at night, steady energy, no vocals, ends where it began so it can loop",
+      "params": {
+        "model_id": "music_v1",
+        "music_length_ms": 120000,
+        "force_instrumental": true,
+        "output_format": "mp3_44100_96"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 120
+      },
+      "hash": "4b9e8ba63ef1da8ae7b78273",
+      "costUsd": 0.3,
+      "costSource": "estimated",
+      "bytes": 1440436,
+      "createdAt": "2026-12-10T17:47:19.054Z",
+      "licence": "Generated with Eleven Music (ElevenLabs) for this project, instrumental. The Music API is paid-plan only; its output may be used commercially under the ElevenLabs terms for that plan."
+    },
+    "music-race-final-1": {
+      "id": "music-race-final",
+      "kind": "music",
+      "category": "audio/music",
+      "file": "generated/audio/music/music-race-final-1.mp3",
+      "source": "elevenlabs",
+      "model": "music_v1",
+      "prompt": "Instrumental intense electronic racing music for the final lap of a street race, 140 BPM, fast breakbeat drums, distorted reese bass, urgent rising synth stabs, tense and thrilling, no vocals, ends where it began so it can loop",
+      "params": {
+        "model_id": "music_v1",
+        "music_length_ms": 120000,
+        "force_instrumental": true,
+        "output_format": "mp3_44100_96"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 120
+      },
+      "hash": "b6056e87cd7c071c5d97a4c5",
+      "costUsd": 0.3,
+      "costSource": "estimated",
+      "bytes": 1321317,
+      "createdAt": "2026-12-10T17:47:40.438Z",
+      "licence": "Generated with Eleven Music (ElevenLabs) for this project, instrumental. The Music API is paid-plan only; its output may be used commercially under the ElevenLabs terms for that plan."
+    },
+    "music-race-1": {
+      "id": "music-race",
+      "kind": "music",
+      "category": "audio/music",
+      "file": "generated/audio/music/music-race-1.mp3",
+      "source": "elevenlabs",
+      "model": "music_v1",
+      "prompt": "Instrumental high-energy electronic racing music for a street racing game, 128 BPM, driving four-on-the-floor drums, punchy sidechained bass, bright synth leads and arpeggios, constant momentum, no breakdowns, no vocals, ends where it began so it can loop",
+      "params": {
+        "model_id": "music_v1",
+        "music_length_ms": 120000,
+        "force_instrumental": true,
+        "output_format": "mp3_44100_96"
+      },
+      "meta": {
+        "loop": true,
+        "seconds": 120
+      },
+      "hash": "363a5ee8d46e542b2fa02524",
+      "costUsd": 0.3,
+      "costSource": "estimated",
+      "bytes": 1440436,
+      "createdAt": "2026-12-10T17:48:29.684Z",
+      "licence": "Generated with Eleven Music (ElevenLabs) for this project, instrumental. The Music API is paid-plan only; its output may be used commercially under the ElevenLabs terms for that plan."
+    }
+  }
+}

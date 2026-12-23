@@ -1,4 +1,4 @@
-// Race routes through the city. A route is a polyline that follows roads, plus checkpoint gates
+﻿// Race routes through the city. A route is a polyline that follows roads, plus checkpoint gates
 // and a starting grid derived from it. Routes are "maps" in the lobby.
 
 import type { RaceMode } from '../configuration/game';
@@ -67,7 +67,7 @@ export interface Route extends RouteDef {
 }
 
 export const ROUTE_DEFS: RouteDef[] = [
-  { id: 'downtown', name: 'Downtown Circuit', description: 'Tight 90° corners between the towers of Port Revel. 1.9 km.', loop: true, modes: ['circuit', 'timetrial'], defaultLaps: 3 },
+  { id: 'downtown', name: 'Downtown Circuit', description: 'Tight 90° corners between the towers of UzbekRace. 1.9 km.', loop: true, modes: ['circuit', 'timetrial'], defaultLaps: 3 },
   { id: 'grandloop', name: 'Grand Loop', description: 'The ring highway: bridges, coastline and long sweepers. 6 km.', loop: true, modes: ['circuit', 'timetrial'], defaultLaps: 1, limpKmh: 60 },
   { id: 'harbor', name: 'Harbor Circuit', description: 'Docks, Market Street bridge and the industrial quays. 2.7 km.', loop: true, modes: ['circuit', 'timetrial'], defaultLaps: 2 },
   { id: 'pass', name: 'Serpent Pass', description: 'From downtown up the mountain switchbacks, through the summit tunnel and down to the docks. Sprint.', loop: false, modes: ['sprint', 'timetrial'], defaultLaps: 1 },
@@ -250,3 +250,5 @@ export function getRoute(id: string): Route {
 }
 
 export const routesForMode = (mode: RaceMode) => ROUTE_DEFS.filter((d) => d.modes.includes(mode));
+
+

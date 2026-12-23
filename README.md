@@ -1,6 +1,6 @@
-# Revline
+﻿# UZBEK RACE
 
-A browser-based, real-time multiplayer 3D street racing game set in **Port Revel**, an original
+A browser-based, real-time multiplayer 3D street racing game set in **Uzbek Race**, an original
 fictional coastal city. Up to **20 players** share one private room: pick a car, spend a €10,000
 budget on server-validated upgrades and cosmetics, ready up and race. The modes are Circuit,
 Sprint, Time Trial, Drag and Free Roam. One host runs everything on their own machine. Friends
@@ -11,7 +11,7 @@ join with a link in a normal browser and need no accounts, installs or cloud ser
   <br><sub>An overtake in a corner on the Downtown Circuit, recorded in the game: the red car takes the inside of the white one, from sixth to fifth. The other five cars are headless bots racing over the network.</sub>
 </p>
 
-![Racing through downtown Port Revel, with the pit bay ahead on the right](docs/screenshots/readme/04-race.jpg)
+![Racing through downtown Uzbek Race, with the pit bay ahead on the right](docs/screenshots/readme/04-race.jpg)
 
 <table>
   <tr>
@@ -28,7 +28,7 @@ join with a link in a normal browser and need no accounts, installs or cloud ser
   </tr>
   <tr>
     <td><img src="docs/screenshots/readme/05-sunset.jpg" alt="Sunset on the Harbor Circuit"><br><sub><b>Sunset</b> on the Harbor Circuit.</sub></td>
-    <td><img src="docs/screenshots/readme/08-map.jpg" alt="Full map of Port Revel with the Grand Loop highlighted"><br><sub><b>City map</b> (M): Port Revel and the route.</sub></td>
+    <td><img src="docs/screenshots/readme/08-map.jpg" alt="Full map of Uzbek Race with the Grand Loop highlighted"><br><sub><b>City map</b> (M): Uzbek Race and the route.</sub></td>
   </tr>
 </table>
 
@@ -295,3 +295,4 @@ docs/     DESIGN, MULTIPLAYER, VEHICLE_PHYSICS, GAME_DESIGN, ASSETS, TESTING, VI
   a small correction after contact.
 - **Fairness:** physics prediction means a player's own car responds instantly. Other cars are
   shown about 110 ms in the past, which is the standard trade-off for browser racing.
+

@@ -1,0 +1,134 @@
+{
+  "size": "1600x900",
+  "vsync": true,
+  "date": "2026-12-09",
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+  "low": {
+    "downtown day": {
+      "fps": 60,
+      "over20ms": 0.6,
+      "low1": 53,
+      "worstMs": 31,
+      "cpuMs": 2.4,
+      "calls": 336,
+      "tris": 546639,
+      "scale": 1
+    },
+    "downtown night": {
+      "fps": 60,
+      "over20ms": 0.3,
+      "low1": 51,
+      "worstMs": 60,
+      "cpuMs": 2.7,
+      "calls": 339,
+      "tris": 585660,
+      "scale": 1
+    },
+    "downtown rain": {
+      "fps": 60,
+      "over20ms": 0.3,
+      "low1": 51,
+      "worstMs": 20,
+      "cpuMs": 2.7,
+      "calls": 344,
+      "tris": 589569,
+      "scale": 1
+    }
+  },
+  "medium": {
+    "downtown day": {
+      "fps": 60,
+      "over20ms": 0.3,
+      "low1": 52,
+      "worstMs": 29,
+      "cpuMs": 3,
+      "calls": 577,
+      "tris": 3564204,
+      "scale": 1
+    },
+    "downtown night": {
+      "fps": 60,
+      "over20ms": 0.3,
+      "low1": 53,
+      "worstMs": 60,
+      "cpuMs": 3.4,
+      "calls": 626,
+      "tris": 3717181,
+      "scale": 1
+    },
+    "downtown rain": {
+      "fps": 60,
+      "over20ms": 0,
+      "low1": 53,
+      "worstMs": 19,
+      "cpuMs": 3.3,
+      "calls": 620,
+      "tris": 3671319,
+      "scale": 1
+    }
+  },
+  "high": {
+    "downtown day": {
+      "fps": 60,
+      "over20ms": 0.3,
+      "low1": 53,
+      "worstMs": 31,
+      "cpuMs": 3.2,
+      "calls": 644,
+      "tris": 4030287,
+      "scale": 1
+    },
+    "downtown night": {
+      "fps": 60,
+      "over20ms": 0.3,
+      "low1": 52,
+      "worstMs": 60,
+      "cpuMs": 3.7,
+      "calls": 705,
+      "tris": 4148854,
+      "scale": 1
+    },
+    "downtown rain": {
+      "fps": 60,
+      "over20ms": 0,
+      "low1": 53,
+      "worstMs": 19,
+      "cpuMs": 3.5,
+      "calls": 687,
+      "tris": 4102483,
+      "scale": 1
+    }
+  },
+  "ultra": {
+    "downtown day": {
+      "fps": 60,
+      "over20ms": 0.3,
+      "low1": 53,
+      "worstMs": 30,
+      "cpuMs": 3.7,
+      "calls": 735,
+      "tris": 4889287,
+      "scale": 1
+    },
+    "downtown night": {
+      "fps": 60,
+      "over20ms": 0.3,
+      "low1": 53,
+      "worstMs": 58,
+      "cpuMs": 3.7,
+      "calls": 777,
+      "tris": 5000514,
+      "scale": 1
+    },
+    "downtown rain": {
+      "fps": 60,
+      "over20ms": 0,
+      "low1": 53,
+      "worstMs": 19,
+      "cpuMs": 3.7,
+      "calls": 762,
+      "tris": 4962607,
+      "scale": 1
+    }
+  }
+}

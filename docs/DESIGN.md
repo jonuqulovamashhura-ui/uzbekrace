@@ -1,4 +1,4 @@
-# Design
+﻿# Design
 
 ## Goals and constraints
 
@@ -48,7 +48,7 @@ The React UI and the game runtime are separate on purpose:
 - The HUD reads a plain mutable `game.hud` object at 20 Hz, so typing in the garage never stalls
   the 3D view and 60 fps driving never re-renders React.
 
-## The world: Port Revel
+## The world: Uzbek Race
 
 The whole city is **generated from a fixed seed** at startup. It takes about 0.7 s on the server
 and about 1.7 s in the browser, including meshes. No map files are shipped. It covers about
@@ -208,7 +208,7 @@ The UI is React 19 with one external store (`useSyncExternalStore`) and plain CS
 
 - **Screens:** main menu, join (with a room preview), lobby, garage, game and results.
 - **Main menu:** three columns around the showcase car.
-  - **Left:** what Revline is, one call to action (**Host a race** or **Join a friend**), the
+  - **Left:** what UZBEK RACE is, one call to action (**Host a race** or **Join a friend**), the
     three steps of a session (host and share, pick and tune, race), and **Driving setup**
     (gearbox, mirror, all settings).
   - **Centre:** the car picker, with arrows and dots for the 12 cars.
@@ -248,3 +248,4 @@ The UI is React 19 with one external store (`useSyncExternalStore`) and plain CS
 | Injection | Names and plates sanitised server-side; React escapes all text; no `innerHTML` |
 | Secrets | ngrok token never read, printed or stored by the project; `.env*` git-ignored; nothing secret in the client bundle |
 | Path traversal | Static file server resolves inside `dist/client` only |
+

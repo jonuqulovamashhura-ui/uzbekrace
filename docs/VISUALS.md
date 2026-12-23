@@ -1,4 +1,4 @@
-# Graphics record
+﻿# Graphics record
 
 Three passes are recorded here. The **GPU and pedestrian upgrade** (latest, next section) moved
 rendering to WebGPU with a WebGL 2 fallback and replaced the stylised pedestrians with realistic,
@@ -407,7 +407,7 @@ The first build was complete as a game but read as a prototype. In order of how 
 | Sky and light | One look per time | Morning, day, sunset, night × clear, cloudy, rain, fog, each with its own sun, fill, fog, exposure and grade; lightning in rain; brighter, readable night |
 | Post | AO, bloom, SMAA | Adds a grade pass (saturation, contrast, vignette); AO no longer outlines soft overlays |
 | Garage | Turntable | Tuning workshop with mirror-polished floor, lift, tool chests, tyre racks, overhead battens, preset camera views |
-| HUD and menus | Cyan dashboard | Revline identity: rev-limiter red on graphite, angular controls, tachometer dial with redline and shift light |
+| HUD and menus | Cyan dashboard | UZBEK RACE identity: rev-limiter red on graphite, angular controls, tachometer dial with redline and shift light |
 | Camera | Fixed feel | Corner lead, and sliders for distance, follow speed, shake and speed zoom |
 | Audio | One engine recipe | Engine character per layout, body type and fitted parts; rev limiter, overrun pops, turbo flutter, gear whine; rain, wet-road hiss, thunder, tunnel reverb, distant city; impacts placed in 3D; mute switch |
 | Assets | Procedural only | Procedural plus an optional, costed generator for textures and sounds ([ASSETS.md](ASSETS.md#generated-assets)) |
@@ -466,3 +466,4 @@ with 20 snapshots per second to every client.
 - **Reflections** are from one captured environment per time of day, not screen-space or
   ray-traced. Only the garage floor is a true mirror.
 - **Measured on one machine.** Frame rates are from one Apple silicon laptop in headless Chromium.
+

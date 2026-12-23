@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "note": "Written by scripts/assets/generate.mjs. Optional: the game falls back to procedural assets for anything not listed.",
+  "textures": {
+    "asphalt": {
+      "url": "/generated/environment/asphalt.webp",
+      "metres": 6
+    },
+    "concrete": {
+      "url": "/generated/environment/concrete.webp",
+      "metres": 5
+    },
+    "grass": {
+      "url": "/generated/environment/grass.webp",
+      "metres": 5
+    },
+    "paving": {
+      "url": "/generated/environment/paving.webp",
+      "metres": 4
+    },
+    "garage-floor": {
+      "url": "/generated/garage/garage-floor.webp",
+      "metres": 6
+    },
+    "garage-wall": {
+      "url": "/generated/garage/garage-wall.webp",
+      "metres": 4
+    }
+  },
+  "audio": {
+    "backfire": [
+      "/generated/audio/car/backfire-1.mp3",
+      "/generated/audio/car/backfire-2.mp3"
+    ],
+    "blowoff": [
+      "/generated/audio/car/blowoff-1.mp3",
+      "/generated/audio/car/blowoff-2.mp3"
+    ],
+    "engine-start": [
+      "/generated/audio/car/engine-start-1.mp3",
+      "/generated/audio/car/engine-start-2.mp3"
+    ],
+    "nitro": [
+      "/generated/audio/car/nitro-1.mp3"
+    ],
+    "shift": [
+      "/generated/audio/car/shift-1.mp3"
+    ],
+    "skid": [
+      "/generated/audio/car/skid-1.mp3"
+    ],
+    "city": [
+      "/generated/audio/city-1.mp3"
+    ],
+    "engine-i4-high": [
+      "/generated/audio/engine/engine-i4-high-1.mp3"
+    ],
+    "engine-i4-idle": [
+      "/generated/audio/engine/engine-i4-idle-1.mp3"
+    ],
+    "engine-i4-low": [
+      "/generated/audio/engine/engine-i4-low-1.mp3"
+    ],
+    "engine-i4-off": [
+      "/generated/audio/engine/engine-i4-off-1.mp3"
+    ],
+    "engine-v6-high": [
+      "/generated/audio/engine/engine-v6-high-1.mp3"
+    ],
+    "engine-v6-idle": [
+      "/generated/audio/engine/engine-v6-idle-1.mp3"
+    ],
+    "engine-v6-low": [
+      "/generated/audio/engine/engine-v6-low-1.mp3"
+    ],
+    "engine-v6-off": [
+      "/generated/audio/engine/engine-v6-off-1.mp3"
+    ],
+    "engine-v8-high": [
+      "/generated/audio/engine/engine-v8-high-1.mp3"
+    ],
+    "engine-v8-idle": [
+      "/generated/audio/engine/engine-v8-idle-1.mp3"
+    ],
+    "engine-v8-low": [
+      "/generated/audio/engine/engine-v8-low-1.mp3"
+    ],
+    "engine-v8-off": [
+      "/generated/audio/engine/engine-v8-off-1.mp3"
+    ],
+    "garage": [
+      "/generated/audio/garage-1.mp3"
+    ],
+    "glass": [
+      "/generated/audio/glass-1.mp3"
+    ],
+    "impact-heavy": [
+      "/generated/audio/impact-heavy-1.mp3",
+      "/generated/audio/impact-heavy-2.mp3"
+    ],
+    "impact-light": [
+      "/generated/audio/impact-light-1.mp3",
+      "/generated/audio/impact-light-2.mp3"
+    ],
+    "music-menu": [
+      "/generated/audio/music/music-menu-1.mp3"
+    ],
+    "music-race": [
+      "/generated/audio/music/music-race-1.mp3"
+    ],
+    "music-race-final": [
+      "/generated/audio/music/music-race-final-1.mp3"
+    ],
+    "rain": [
+      "/generated/audio/rain-1.mp3"
+    ],
+    "thunder": [
+      "/generated/audio/thunder-1.mp3",
+      "/generated/audio/thunder-2.mp3"
+    ],
+    "wrench": [
+      "/generated/audio/wrench-1.mp3"
+    ]
+  },
+  "loops": [
+    "nitro",
+    "skid",
+    "city",
+    "engine-i4-high",
+    "engine-i4-idle",
+    "engine-i4-low",
+    "engine-i4-off",
+    "engine-v6-high",
+    "engine-v6-idle",
+    "engine-v6-low",
+    "engine-v6-off",
+    "engine-v8-high",
+    "engine-v8-idle",
+    "engine-v8-low",
+    "engine-v8-off",
+    "garage",
+    "music-menu",
+    "music-race",
+    "music-race-final",
+    "rain"
+  ],
+  "images": {
+    "ref-brute-19": {
+      "url": "/generated/vehicles/ref/ref-brute-19.webp"
+    },
+    "ref-brute-5": {
+      "url": "/generated/vehicles/ref/ref-brute-5.webp"
+    },
+    "ref-compact-19": {
+      "url": "/generated/vehicles/ref/ref-compact-19.webp"
+    },
+    "ref-compact-5": {
+      "url": "/generated/vehicles/ref/ref-compact-5.webp"
+    },
+    "ref-coupe70-19": {
+      "url": "/generated/vehicles/ref/ref-coupe70-19.webp"
+    },
+    "ref-coupe70-5": {
+      "url": "/generated/vehicles/ref/ref-coupe70-5.webp"
+    },
+    "ref-drift-19": {
+      "url": "/generated/vehicles/ref/ref-drift-19.webp"
+    },
+    "ref-drift-5": {
+      "url": "/generated/vehicles/ref/ref-drift-5.webp"
+    },
+    "ref-exec-19": {
+      "url": "/generated/vehicles/ref/ref-exec-19.webp"
+    },
+    "ref-exec-5": {
+      "url": "/generated/vehicles/ref/ref-exec-5.webp"
+    },
+    "ref-gt60-19": {
+      "url": "/generated/vehicles/ref/ref-gt60-19.webp"
+    },
+    "ref-gt60-5": {
+      "url": "/generated/vehicles/ref/ref-gt60-5.webp"
+    },
+    "ref-hatch-11": {
+      "url": "/generated/vehicles/ref/ref-hatch-11.webp"
+    },
+    "ref-hatch-23": {
+      "url": "/generated/vehicles/ref/ref-hatch-23.webp"
+    },
+    "ref-hatch-37": {
+      "url": "/generated/vehicles/ref/ref-hatch-37.webp"
+    },
+    "ref-hatch": {
+      "url": "/generated/vehicles/ref/ref-hatch.webp"
+    },
+    "ref-muscle": {
+      "url": "/generated/vehicles/ref/ref-muscle.webp"
+    },
+    "ref-rally-19": {
+      "url": "/generated/vehicles/ref/ref-rally-19.webp"
+    },
+    "ref-rally-5": {
+      "url": "/generated/vehicles/ref/ref-rally-5.webp"
+    },
+    "ref-sports": {
+      "url": "/generated/vehicles/ref/ref-sports.webp"
+    },
+    "ref-suv-19": {
+      "url": "/generated/vehicles/ref/ref-suv-19.webp"
+    },
+    "ref-suv-5": {
+      "url": "/generated/vehicles/ref/ref-suv-5.webp"
+    }
+  }
+}

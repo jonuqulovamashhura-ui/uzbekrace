@@ -1,0 +1,57 @@
+{
+  "size": "1600x900",
+  "vsync": true,
+  "backend": "webgpu",
+  "date": "2026-12-18",
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+  "high": {
+    "downtown day": {
+      "fps": 59,
+      "over20ms": 1.1,
+      "low1": 48,
+      "worstMs": 59,
+      "p50Ms": 16.5,
+      "p95Ms": 19.1,
+      "p99Ms": 20.9,
+      "cpuMs": 14.3,
+      "gpuMs": 4.1,
+      "calls": 1093,
+      "tris": 7091473,
+      "scale": 1,
+      "backend": "WebGPU",
+      "peds": 9
+    },
+    "downtown night": {
+      "fps": 59,
+      "over20ms": 6.8,
+      "low1": 38,
+      "worstMs": 38,
+      "p50Ms": 16.4,
+      "p95Ms": 22.3,
+      "p99Ms": 26.4,
+      "cpuMs": 14.5,
+      "gpuMs": 3.8,
+      "calls": 1219,
+      "tris": 7703949,
+      "scale": 1,
+      "backend": "WebGPU",
+      "peds": 12
+    },
+    "downtown rain": {
+      "fps": 58,
+      "over20ms": 10.1,
+      "low1": 37,
+      "worstMs": 47,
+      "p50Ms": 16.9,
+      "p95Ms": 22.1,
+      "p99Ms": 26.8,
+      "cpuMs": 14.5,
+      "gpuMs": 3.4,
+      "calls": 1172,
+      "tris": 7823674,
+      "scale": 1,
+      "backend": "WebGPU",
+      "peds": 7
+    }
+  }
+}

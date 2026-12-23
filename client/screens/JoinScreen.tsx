@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+﻿import { useEffect, useState } from 'react';
 import { joinRoom, savedName, leaveRoom, connection } from '../state/session';
 import { useStore } from '../state/store';
 import { LIMITS } from '../../shared/configuration/game';
@@ -32,7 +32,7 @@ export function JoinScreen() {
     <div className="menu">
       <div className="menu-left">
       <header className="menu-hero">
-        <div className="brand-mark big">REVLINE</div>
+        <div className="brand-mark big">UzbekRace</div>
         <p className="tagline">You have been invited to race.</p>
       </header>
       <section className="panel start-card">
@@ -66,3 +66,5 @@ export function JoinScreen() {
     </div>
   );
 }
+
+

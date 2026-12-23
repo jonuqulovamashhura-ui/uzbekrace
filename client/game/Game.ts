@@ -1,4 +1,4 @@
-// The 3D runtime. Owns the scene, renderer, city, cars, camera, effects and audio, runs the fixed
+﻿// The 3D runtime. Owns the scene, renderer, city, cars, camera, effects and audio, runs the fixed
 // 60 Hz input/prediction loop and renders every animation frame. React screens sit on top and
 // read HUD values from `game.hud` (mutated in place, polled by the HUD at display rate).
 
@@ -252,7 +252,7 @@ export class Game {
       this.scene.add(this.city.root);
       this.city.setNight(this.night);
       this.city.setWet(this.sky.state.wet);
-      console.info(`[revline] city ready in ${Math.round(performance.now() - t0)} ms`, this.city.stats);
+      console.info(`[UzbekRace] city ready in ${Math.round(performance.now() - t0)} ms`, this.city.stats);
       this.ready = true;
       this.listeners.forEach((l) => l());
       // Compile every shader before it is first seen (asynchronous on both backends, so no hitch).
@@ -457,9 +457,9 @@ export class Game {
     } else if (a === 'reset') {
       if (this.local && this.conn) void this.conn.act({ kind: 'reset' }).then((r) => { if (!r.ok && r.code !== 'cooldown' && r.error) toast(r.error!, 'error'); });
     } else if (a === 'map') {
-      window.dispatchEvent(new CustomEvent('revline:map'));
+      window.dispatchEvent(new CustomEvent('UzbekRace:map'));
     } else if (a === 'menu') {
-      window.dispatchEvent(new CustomEvent('revline:menu'));
+      window.dispatchEvent(new CustomEvent('UzbekRace:menu'));
     } else if (a === 'debug') {
       setState({ settings: { ...st.settings, showFps: !st.settings.showFps } });
     } else if ((a === 'shiftUp' || a === 'shiftDown') && st.settings.transmission === 'manual' && this.local) {
@@ -500,7 +500,7 @@ export class Game {
     const def = id ? VEHICLE_BY_ID.get(id) : undefined;
     if (!def || !this.city) return;
     void loadVehicleAssets();
-    const cfg = defaultConfig(def.id, 'REVLINE');
+    const cfg = defaultConfig(def.id, 'UzbekRace');
     const view = new CarView(def, cfg.cosmetics, [], '', '#fff', 7, { isLocal: true });
     view.nameTag.visible = false;
     view.root.traverse((o) => { const m = o as THREE.Mesh; if (m.isMesh) m.castShadow = this.renderer.preset.shadows && !m.userData.noShadow; });
@@ -1053,6 +1053,8 @@ function disposeTree(o: THREE.Object3D) {
 export const game = new Game();
 
 // Debug handle for the browser console in development builds only.
-if (import.meta.env.DEV) (window as unknown as { revline: unknown }).revline = { game, getWorld, getState, audio };
+if (import.meta.env.DEV) (window as unknown as { UzbekRace: unknown }).UzbekRace = { game, getWorld, getState, audio };
 
 function round1(v: number) { return Math.round(v * 10) / 10; }
+
+

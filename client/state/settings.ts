@@ -1,4 +1,4 @@
-// Local player settings (graphics, audio, controls), persisted in localStorage.
+﻿// Local player settings (graphics, audio, controls), persisted in localStorage.
 
 import type { GraphicsPreset, GraphicsOptions } from '../game/rendering/quality';
 import type { BackendPref, GpuTier } from '../game/rendering/gpu';
@@ -88,7 +88,7 @@ function detectPreset(): GraphicsPreset {
   return cores >= 8 ? 'high' : 'medium';
 }
 
-const KEY = 'revline:settings:v1';
+const KEY = 'UzbekRace:settings:v1';
 
 export function loadSettings(): Settings {
   const base: Settings = {
@@ -125,3 +125,5 @@ export function loadSettings(): Settings {
 export function saveSettings(s: Settings) {
   try { localStorage.setItem(KEY, JSON.stringify(s)); } catch { /* private mode */ }
 }
+
+

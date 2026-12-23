@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+﻿import { useEffect, useRef, useState } from 'react';
 import { game } from './game/Game';
 import { audio } from './game/audio/audio';
 import { boot } from './state/session';
@@ -36,7 +36,7 @@ export function App() {
       else if (s.screen === 'game') setState({ menuOpen: !s.menuOpen });
       else if (s.screen === 'garage') setState({ screen: 'lobby' });
     };
-    addEventListener('revline:menu', menu);
+    addEventListener('UzbekRace:menu', menu);
     // Esc also works outside the game screen (the input manager only fires it while driving).
     const esc = (e: KeyboardEvent) => { if (e.code === 'Escape' && getState().screen !== 'game') menu(); };
     addEventListener('keydown', esc);
@@ -45,7 +45,7 @@ export function App() {
       removeEventListener('pointerdown', unlock);
       removeEventListener('keydown', unlock);
       removeEventListener('click', click, true);
-      removeEventListener('revline:menu', menu);
+      removeEventListener('UzbekRace:menu', menu);
       removeEventListener('keydown', esc);
     };
   }, []);
@@ -67,12 +67,14 @@ export function App() {
         <Toasts />
         {!ready && (
           <div className="loading">
-            <div className="brand-mark">REVLINE</div>
+            <div className="brand-mark">UzbekRace</div>
             <div className="loading-bar"><span /></div>
-            <p>Building Port Revel…</p>
+            <p>Joiqulov Jonibek va Orifjonov Muhibilo tomonidan yaratilgan…</p>
           </div>
         )}
       </div>
     </>
   );
 }
+
+

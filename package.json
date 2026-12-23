@@ -1,8 +1,8 @@
-{
-  "name": "revline",
+﻿{
+  "name": "UzbekRace",
   "version": "1.0.0",
   "private": true,
-  "description": "Revline — browser-based 3D multiplayer open-world street racing for up to 20 players.",
+  "description": "UzbekRace — browser-based 3D multiplayer open-world street racing for up to 20 players.",
   "license": "MIT",
   "type": "module",
   "engines": {
@@ -54,3 +54,5 @@
     "fsevents@2.3.3": true
   }
 }
+
+

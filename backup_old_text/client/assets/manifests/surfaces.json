@@ -1,0 +1,53 @@
+{
+  "note": "Written by scripts/assets/surfaces.mjs. Ground surface photographs (Poly Haven, CC0).",
+  "surfaces": {
+    "asphalt": {
+      "id": "asphalt_02",
+      "albedo": "/surfaces/asphalt_02-albedo.webp",
+      "detail": "/surfaces/asphalt_02-detail.webp",
+      "metres": 3,
+      "mean": 0.1098,
+      "roughness": 0.77,
+      "bytes": 974552,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/asphalt_02",
+        "licence": "CC0-1.0",
+        "author": "Rob Tuytel",
+        "name": "Asphalt 02"
+      }
+    },
+    "paving": {
+      "id": "concrete_pavement",
+      "albedo": "/surfaces/concrete_pavement-albedo.webp",
+      "detail": "/surfaces/concrete_pavement-detail.webp",
+      "metres": 1.8,
+      "mean": 0.1831,
+      "roughness": 0.86,
+      "bytes": 836130,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/concrete_pavement",
+        "licence": "CC0-1.0",
+        "author": "Charlotte Baglioni",
+        "name": "Concrete Pavement"
+      }
+    },
+    "concrete": {
+      "id": "rough_concrete",
+      "albedo": "/surfaces/rough_concrete-albedo.webp",
+      "detail": "/surfaces/rough_concrete-detail.webp",
+      "metres": 1.2,
+      "mean": 0.4644,
+      "roughness": 0.84,
+      "bytes": 1014830,
+      "source": {
+        "kind": "licensed",
+        "url": "https://polyhaven.com/a/rough_concrete",
+        "licence": "CC0-1.0",
+        "author": "Dimitrios Savva",
+        "name": "Rough Concrete"
+      }
+    }
+  }
+}

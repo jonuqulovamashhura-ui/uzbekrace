@@ -1,0 +1,76 @@
+{
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+  "preset": "high",
+  "day-chase": {
+    "a": true,
+    "b": true,
+    "fps": 54,
+    "frameMs": 5,
+    "calls": 794,
+    "tris": 3055816
+  },
+  "day-car-front": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 5,
+    "calls": 600,
+    "tris": 3496699
+  },
+  "day-street": {
+    "a": true,
+    "b": true,
+    "fps": 58,
+    "frameMs": 5,
+    "calls": 779,
+    "tris": 4215144
+  },
+  "district": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 5.5,
+    "calls": 731,
+    "tris": 3987205
+  },
+  "pavement": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 5.2,
+    "calls": 923,
+    "tris": 3989816
+  },
+  "sunset-harbor": {
+    "a": true,
+    "b": true,
+    "fps": 58,
+    "frameMs": 7.1,
+    "calls": 1202,
+    "tris": 1904770
+  },
+  "night-chase": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 7,
+    "calls": 850,
+    "tris": 3475915
+  },
+  "night-car": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 4.8,
+    "calls": 661,
+    "tris": 3705911
+  },
+  "rain-chase": {
+    "a": true,
+    "b": true,
+    "fps": 54,
+    "frameMs": 5.7,
+    "calls": 961,
+    "tris": 3458781
+  }
+}

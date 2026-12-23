@@ -1,8 +1,8 @@
-# Game design
+﻿# Game design
 
 ## Pitch
 
-Twenty friends, one link and a whole city. A Revline night out has four beats:
+Twenty friends, one link and a whole city. A UZBEK RACE night out has four beats:
 
 1. Show up in the lobby.
 2. Argue in the garage about whether a turbo beats racing tyres on a €10,000 budget.
@@ -116,8 +116,9 @@ The host can also choose:
 
 ## Fiction and originality
 
-- **Setting:** Port Revel is an invented coastal city.
+- **Setting:** Uzbek Race is an invented coastal city.
 - **Cars:** the brands (Kessler, Vanta, Orion, Hakuto, Brava, Ironclad, Strada, Nimbus, Taiga,
   Kaido, Rosso, Meridian) are invented. The car shapes are generic body styles generated from
   dimensions.
 - **Assets:** nothing is taken from any commercial game (see [ASSETS.md](ASSETS.md)).
+

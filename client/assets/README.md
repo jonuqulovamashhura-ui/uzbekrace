@@ -1,8 +1,8 @@
-# Revline assets
+﻿# UZBEK RACE assets
 
 Everything in this folder is served as-is at the site root (it is Vite's `publicDir`).
 
-Revline draws its cars, city, garage, effects and sounds in code, so the game is complete with
+UZBEK RACE draws its cars, city, garage, effects and sounds in code, so the game is complete with
 this folder almost empty. Files here are optional upgrades that are layered over the procedural
 versions when present.
 
@@ -21,3 +21,4 @@ Originals from the generation services are kept outside this folder in `.cache/a
 (git-ignored) so they are never shipped or committed.
 
 See `docs/ASSETS.md` for the generation workflow, budget and licensing notes.
+

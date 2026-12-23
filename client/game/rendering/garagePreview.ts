@@ -1,4 +1,4 @@
-// The garage: a working tuning shop built around the car. Polished concrete that mirrors the car
+﻿// The garage: a working tuning shop built around the car. Polished concrete that mirrors the car
 // and the lights, painted block walls, roller doors, a two-post lift, tool chests, a workbench,
 // tyre racks and overhead LED battens. The car's paint reflects the room itself (the environment
 // map is captured from this scene), so finishes read the way they will on the street.
@@ -78,7 +78,7 @@ export class GaragePreview {
   constructor(private canvas: HTMLCanvasElement) {
     // Same backend choice as the street (WebGPU where a real adapter exists, WebGL 2 otherwise):
     // the car's paint and glass are node materials that only the WebGPU renderer can draw.
-    const settingsPref = (() => { try { return JSON.parse(localStorage.getItem('revline:settings:v1') ?? '{}').backend; } catch { return undefined; } })();
+    const settingsPref = (() => { try { return JSON.parse(localStorage.getItem('UzbekRace:settings:v1') ?? '{}').backend; } catch { return undefined; } })();
     this.renderer = new WebGPURenderer({ canvas, antialias: true, alpha: false, powerPreference: 'high-performance', forceWebGL: pickBackend(settingsPref ?? 'auto', gpuCaps()) === 'webgl2' });
     this.renderer.setPixelRatio(Math.min(2, devicePixelRatio || 1));
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -265,7 +265,7 @@ export class GaragePreview {
       ctx.fillStyle = '#f4f5f7';
       ctx.font = 'italic 800 132px "Inter", "Helvetica Neue", Arial, sans-serif';
       ctx.textBaseline = 'middle';
-      ctx.fillText('REVLINE', 220, 122);
+      ctx.fillText('UzbekRace', 220, 122);
       ctx.fillStyle = '#8f96a3';
       ctx.font = '600 30px "Inter", Arial, sans-serif';
       ctx.fillText('T U N I N G   W O R K S', 226, 212);
@@ -569,3 +569,5 @@ export class GaragePreview {
     this.renderer.dispose();
   }
 }
+
+

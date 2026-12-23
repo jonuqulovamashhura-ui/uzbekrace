@@ -1,4 +1,4 @@
-// Connects the WebSocket to the UI store and the 3D runtime: create/join/resume, routing of
+﻿// Connects the WebSocket to the UI store and the 3D runtime: create/join/resume, routing of
 // server messages, screen transitions, and the per-tab session token used to reconnect.
 
 import { Connection, randomKey } from '../game/networking/connection';
@@ -7,8 +7,8 @@ import { audio } from '../game/audio/audio';
 import type { Action, ServerMessage } from '../../shared/protocol/messages';
 import { getState, setState, toast, emitGameEvent } from './store';
 
-const TOKEN_KEY = (invite: string) => `revline:seat:${invite}`;
-const NAME_KEY = 'revline:name';
+const TOKEN_KEY = (invite: string) => `UzbekRace:seat:${invite}`;
+const NAME_KEY = 'UzbekRace:name';
 
 export function savedName() { try { return localStorage.getItem(NAME_KEY) ?? ''; } catch { return ''; } }
 function saveName(n: string) { try { localStorage.setItem(NAME_KEY, n); } catch { /* private mode */ } }
@@ -153,3 +153,5 @@ export function leaveRoom() {
 
 // Debug handle for the browser console in development builds only.
 if (import.meta.env.DEV) Object.assign(window as unknown as Record<string, unknown>, { revlineSession: { createRoom, joinRoom, act, leaveRoom } });
+
+

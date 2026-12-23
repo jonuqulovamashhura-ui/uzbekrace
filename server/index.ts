@@ -1,4 +1,4 @@
-// Production entry: serves the built client from dist/client and the game on one port.
+﻿// Production entry: serves the built client from dist/client and the game on one port.
 //   PORT=8080 HOST=0.0.0.0 PUBLIC_URL=https://example.ngrok-free.app node dist/server/index.mjs
 
 import { fileURLToPath } from 'node:url';
@@ -13,10 +13,10 @@ const host = process.env.HOST ?? '0.0.0.0';
 export async function start(publicUrl: string | null = process.env.PUBLIC_URL ?? null, { handleSignals = true } = {}) {
   const t0 = performance.now();
   getWorld(); // build the city once before accepting players
-  const app = createGameServer({ port, host, staticDir: join(here, '..', 'client'), publicUrl, log: (m) => console.log(`[revline] ${m}`) });
+  const app = createGameServer({ port, host, staticDir: join(here, '..', 'client'), publicUrl, log: (m) => console.log(`[UzbekRace] ${m}`) });
   const actual = await app.listen();
-  console.log(`[revline] world ready in ${Math.round(performance.now() - t0)} ms`);
-  console.log(`[revline] game running on http://localhost:${actual}`);
+  console.log(`[UzbekRace] world ready in ${Math.round(performance.now() - t0)} ms`);
+  console.log(`[UzbekRace] game running on http://localhost:${actual}`);
   if (handleSignals) {
     const stop = () => { void app.close().then(() => process.exit(0)); };
     process.on('SIGINT', stop);
@@ -26,3 +26,5 @@ export async function start(publicUrl: string | null = process.env.PUBLIC_URL ??
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) void start();
+
+

@@ -1,4 +1,4 @@
-// Captures comparable gameplay screenshots from a running dev server (npm run dev) with a real
+﻿// Captures comparable gameplay screenshots from a running dev server (npm run dev) with a real
 // GPU-backed Chromium, for before/after visual review.
 //
 //   npx tsx scripts/shots.ts --label before [--preset high] [--backend webgpu|webgl] [--url http://127.0.0.1:8080] [--only night,rain]
@@ -101,12 +101,12 @@ async function js<T>(page: Page, fn: string): Promise<T> { return page.evaluate(
 async function main() {
   const browser = await chromium.launch({ headless: true, args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist', '--enable-webgl', '--enable-unsafe-webgpu', '--autoplay-policy=no-user-gesture-required'] });
   const ctx = await browser.newContext({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 });
-  await ctx.addInitScript(`try { const k='revline:settings:v1'; const s=JSON.parse(localStorage.getItem(k)||'{}'); s.graphics='${preset}'; s.graphicsChosen=true; s.backend='${backend}'; s.dynamicResolution=false; s.volumes={master:0,engine:0,environment:0,music:0,sfx:0}; localStorage.setItem(k, JSON.stringify(s)); } catch {}`);
+  await ctx.addInitScript(`try { const k='UzbekRace:settings:v1'; const s=JSON.parse(localStorage.getItem(k)||'{}'); s.graphics='${preset}'; s.graphicsChosen=true; s.backend='${backend}'; s.dynamicResolution=false; s.volumes={master:0,engine:0,environment:0,music:0,sfx:0}; localStorage.setItem(k, JSON.stringify(s)); } catch {}`);
   const page = await ctx.newPage();
   page.on('pageerror', (e) => console.error('[page error]', e.message));
   page.on('console', (m) => { if (m.text().startsWith('district:')) console.log(m.text()); if (m.type() === 'error') console.error('[console]', m.text().slice(0, 900)); });
   await page.goto(url);
-  await page.waitForFunction('window.revline && window.revline.game.ready', undefined, { timeout: 120_000 });
+  await page.waitForFunction('window.UzbekRace && window.UzbekRace.game.ready', undefined, { timeout: 120_000 });
   const gpu = await js<string>(page, `const gl = document.createElement('canvas').getContext('webgl2'); const i = gl.getExtension('WEBGL_debug_renderer_info'); return i ? gl.getParameter(i.UNMASKED_RENDERER_WEBGL) : 'unknown';`);
   console.log('renderer:', gpu);
   // A partial run (--only) updates the existing file instead of replacing it.
@@ -131,7 +131,7 @@ async function main() {
     const idx = String(n++).padStart(2, '0');
     if (only.length && !only.includes(s.name)) continue;
     const res = await js<string>(page, `
-      const S = revlineSession, G = revline.game;
+      const S = revlineSession, G = UzbekRace.game;
       await S.act({ kind: 'lobby' }).catch(() => {});
       await new Promise(r => setTimeout(r, 400));
       ${s.vehicle ? `await S.act({ kind: 'garage', garage: { kind: 'vehicle', vehicleId: '${s.vehicle}' } });` : `await S.act({ kind: 'garage', garage: { kind: 'vehicle', vehicleId: 'orion-sabre' } });`}
@@ -150,7 +150,7 @@ async function main() {
     await page.screenshot({ path: join(out, `${idx}-${s.name}.png`) });
     for (const [k, v] of (s.variants ?? []).entries()) {
       await js(page, `
-        const st = revline.getState(), me = st.room.players.find((p) => p.slot === st.slot);
+        const st = UzbekRace.getState(), me = st.room.players.find((p) => p.slot === st.slot);
         me.config = { ...me.config, cosmetics: { ...me.config.cosmetics, rims: 'stock', tires: 'stock', rimColor: 'stock', ...${JSON.stringify(v)} } };
         await new Promise(r => setTimeout(r, 900));
       `);
@@ -165,3 +165,5 @@ async function main() {
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });
+
+

@@ -1,4 +1,4 @@
-// Dev check: builds the whole Web Audio graph in a headless page, drives every voice type and
+﻿// Dev check: builds the whole Web Audio graph in a headless page, drives every voice type and
 // one-shot for a few seconds and reports runtime errors and the output level of each engine.
 import { chromium } from '@playwright/test';
 
@@ -9,13 +9,13 @@ const errors: string[] = [];
 page.on('pageerror', (e) => errors.push(e.message));
 page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text().slice(0, 300)); });
 await page.goto(url);
-await page.waitForFunction('window.revline && window.revline.game.ready', undefined, { timeout: 120_000 });
+await page.waitForFunction('window.UzbekRace && window.UzbekRace.game.ready', undefined, { timeout: 120_000 });
 // Passed as a string so the bundler's helper functions are not needed inside the page.
 const result = await page.evaluate(`(async () => {
-  const audio = window.revline.audio;
+  const audio = window.UzbekRace.audio;
   // Stop the game loop so its own per-frame audio update does not override the test values.
-  window.revline.game.paused = true;
-  const cam = window.revline.game.camera.position;
+  window.UzbekRace.game.paused = true;
+  const cam = window.UzbekRace.game.camera.position;
   audio.unlock();
   audio.setVolumes({ master: 1, engine: 1, environment: 1, music: 0, sfx: 1 }, false);
   const c = audio.c;
@@ -67,3 +67,5 @@ const result = await page.evaluate(`(async () => {
 console.log(JSON.stringify(result, null, 1));
 console.log(errors.length ? `ERRORS:\n${errors.join('\n')}` : 'no runtime errors');
 await browser.close();
+
+

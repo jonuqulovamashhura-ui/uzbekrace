@@ -1,0 +1,148 @@
+{
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1 Pro, Unspecified Version)",
+  "preset": "high",
+  "day-chase": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.5,
+    "calls": 618,
+    "tris": 3090252
+  },
+  "day-car-front": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.1,
+    "calls": 417,
+    "tris": 3401051
+  },
+  "day-car-rear": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.9,
+    "calls": 561,
+    "tris": 3385019
+  },
+  "day-car-side": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.5,
+    "calls": 498,
+    "tris": 3826151
+  },
+  "day-street": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 4.3,
+    "calls": 712,
+    "tris": 4259649
+  },
+  "district": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.9,
+    "calls": 601,
+    "tris": 4033811
+  },
+  "district-wide": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.2,
+    "calls": 442,
+    "tris": 3912079
+  },
+  "pavement": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.7,
+    "calls": 587,
+    "tris": 3795535
+  },
+  "sunset-harbor": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3,
+    "calls": 448,
+    "tris": 1214275
+  },
+  "night-chase": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 4,
+    "calls": 686,
+    "tris": 3309736
+  },
+  "night-car": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.6,
+    "calls": 477,
+    "tris": 3656632
+  },
+  "rain-chase": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.9,
+    "calls": 658,
+    "tris": 3148627
+  },
+  "highway": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.3,
+    "calls": 556,
+    "tris": 1111413
+  },
+  "residential": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.2,
+    "calls": 429,
+    "tris": 951715
+  },
+  "muscle-car": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.4,
+    "calls": 422,
+    "tris": 1895908
+  },
+  "hero-car": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.5,
+    "calls": 397,
+    "tris": 2015514
+  },
+  "sports-car": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 3.2,
+    "calls": 409,
+    "tris": 1667531
+  },
+  "suv": {
+    "a": true,
+    "b": true,
+    "fps": 60,
+    "frameMs": 2.5,
+    "calls": 206,
+    "tris": 518341
+  }
+}

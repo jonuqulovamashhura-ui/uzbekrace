@@ -1,0 +1,390 @@
+{
+  "note": "Written by scripts/assets/characters.mjs. MakeHuman CC0 assets (see docs/ASSETS.md).",
+  "bones": [
+    "Root",
+    "pelvis",
+    "thigh_l",
+    "calf_l",
+    "foot_l",
+    "ball_l",
+    "thigh_r",
+    "calf_r",
+    "foot_r",
+    "ball_r",
+    "spine_01",
+    "spine_02",
+    "spine_03",
+    "clavicle_l",
+    "clavicle_r",
+    "upperarm_l",
+    "lowerarm_l",
+    "hand_l",
+    "upperarm_r",
+    "lowerarm_r",
+    "hand_r",
+    "neck_01",
+    "head",
+    "index_01_l",
+    "index_01_r",
+    "index_02_l",
+    "index_02_r",
+    "index_03_l",
+    "index_03_r",
+    "middle_01_l",
+    "middle_01_r",
+    "middle_02_l",
+    "middle_02_r",
+    "middle_03_l",
+    "middle_03_r",
+    "pinky_01_l",
+    "pinky_01_r",
+    "pinky_02_l",
+    "pinky_02_r",
+    "pinky_03_l",
+    "pinky_03_r",
+    "ring_01_l",
+    "ring_01_r",
+    "ring_02_l",
+    "ring_02_r",
+    "ring_03_l",
+    "ring_03_r",
+    "thumb_01_l",
+    "thumb_01_r",
+    "thumb_02_l",
+    "thumb_02_r",
+    "thumb_03_l",
+    "thumb_03_r"
+  ],
+  "characters": {
+    "m-young-african": {
+      "url": "/characters/m-young-african.glb",
+      "albedo": "/characters/m-young-african.webp",
+      "normal": "/characters/m-young-african_n.webp",
+      "gender": "male",
+      "age": 28,
+      "height": 1.816,
+      "tris": [
+        25960,
+        8956,
+        2521
+      ],
+      "walk": "Walk_Loop",
+      "bytes": 703378,
+      "parts": {
+        "skin": "young_african_male",
+        "hair": "short02",
+        "clothes": [
+          "male_casualsuit02"
+        ],
+        "shoes": "shoes02",
+        "eyes": "brown",
+        "eyebrows": "eyebrow001",
+        "eyelashes": "eyelashes02"
+      },
+      "source": {
+        "kind": "licensed",
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "licence": "CC0-1.0",
+        "author": "MakeHuman team (Data Collection AB, Joel Palmius, Jonas Hauquier)",
+        "modified": "shaped with MakeHuman macro targets, clothes fitted, atlased, simplified LODs, recompressed"
+      }
+    },
+    "f-young-caucasian": {
+      "url": "/characters/f-young-caucasian.glb",
+      "albedo": "/characters/f-young-caucasian.webp",
+      "normal": "/characters/f-young-caucasian_n.webp",
+      "gender": "female",
+      "age": 24,
+      "height": 1.677,
+      "tris": [
+        29854,
+        10320,
+        2912
+      ],
+      "walk": "Walk_Loop",
+      "bytes": 930514,
+      "parts": {
+        "skin": "young_caucasian_female",
+        "hair": "ponytail01",
+        "clothes": [
+          "female_casualsuit01"
+        ],
+        "shoes": "shoes05",
+        "eyes": "blue",
+        "eyebrows": "eyebrow010",
+        "eyelashes": "eyelashes01"
+      },
+      "source": {
+        "kind": "licensed",
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "licence": "CC0-1.0",
+        "author": "MakeHuman team (Data Collection AB, Joel Palmius, Jonas Hauquier)",
+        "modified": "shaped with MakeHuman macro targets, clothes fitted, atlased, simplified LODs, recompressed"
+      }
+    },
+    "m-middle-asian": {
+      "url": "/characters/m-middle-asian.glb",
+      "albedo": "/characters/m-middle-asian.webp",
+      "normal": "/characters/m-middle-asian_n.webp",
+      "gender": "male",
+      "age": 46,
+      "height": 1.728,
+      "tris": [
+        31712,
+        10969,
+        3097
+      ],
+      "walk": "Walk_Formal_Loop",
+      "bytes": 990458,
+      "parts": {
+        "skin": "middleage_asian_male",
+        "hair": "short01",
+        "clothes": [
+          "male_worksuit01"
+        ],
+        "shoes": "shoes03",
+        "eyes": "brown",
+        "eyebrows": "eyebrow003",
+        "eyelashes": "eyelashes02"
+      },
+      "source": {
+        "kind": "licensed",
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "licence": "CC0-1.0",
+        "author": "MakeHuman team (Data Collection AB, Joel Palmius, Jonas Hauquier)",
+        "modified": "shaped with MakeHuman macro targets, clothes fitted, atlased, simplified LODs, recompressed"
+      }
+    },
+    "f-young-asian": {
+      "url": "/characters/f-young-asian.glb",
+      "albedo": "/characters/f-young-asian.webp",
+      "normal": "/characters/f-young-asian_n.webp",
+      "gender": "female",
+      "age": 25,
+      "height": 1.608,
+      "tris": [
+        25986,
+        8965,
+        2524
+      ],
+      "walk": "Walk_Formal_Loop",
+      "bytes": 784656,
+      "parts": {
+        "skin": "young_asian_female",
+        "hair": "bob02",
+        "clothes": [
+          "female_elegantsuit01"
+        ],
+        "shoes": "shoes06",
+        "eyes": "brownlight",
+        "eyebrows": "eyebrow011",
+        "eyelashes": "eyelashes01"
+      },
+      "source": {
+        "kind": "licensed",
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "licence": "CC0-1.0",
+        "author": "MakeHuman team (Data Collection AB, Joel Palmius, Jonas Hauquier)",
+        "modified": "shaped with MakeHuman macro targets, clothes fitted, atlased, simplified LODs, recompressed"
+      }
+    },
+    "m-old-caucasian": {
+      "url": "/characters/m-old-caucasian.glb",
+      "albedo": "/characters/m-old-caucasian.webp",
+      "normal": "/characters/m-old-caucasian_n.webp",
+      "gender": "male",
+      "age": 72,
+      "height": 1.745,
+      "tris": [
+        25558,
+        8816,
+        2482
+      ],
+      "walk": "Walk_Loop",
+      "bytes": 848236,
+      "parts": {
+        "skin": "old_caucasian_male",
+        "hair": "short04",
+        "clothes": [
+          "male_casualsuit05"
+        ],
+        "shoes": "shoes01",
+        "eyes": "grey",
+        "eyebrows": "eyebrow005",
+        "eyelashes": "eyelashes02"
+      },
+      "source": {
+        "kind": "licensed",
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "licence": "CC0-1.0",
+        "author": "MakeHuman team (Data Collection AB, Joel Palmius, Jonas Hauquier)",
+        "modified": "shaped with MakeHuman macro targets, clothes fitted, atlased, simplified LODs, recompressed"
+      }
+    },
+    "f-middle-african": {
+      "url": "/characters/f-middle-african.glb",
+      "albedo": "/characters/f-middle-african.webp",
+      "normal": "/characters/f-middle-african_n.webp",
+      "gender": "female",
+      "age": 45,
+      "height": 1.687,
+      "tris": [
+        29726,
+        10275,
+        2899
+      ],
+      "walk": "Walk_Loop",
+      "bytes": 997836,
+      "parts": {
+        "skin": "middleage_african_female",
+        "hair": "afro01",
+        "clothes": [
+          "female_casualsuit02"
+        ],
+        "shoes": "shoes04",
+        "eyes": "brown",
+        "eyebrows": "eyebrow009",
+        "eyelashes": "eyelashes03"
+      },
+      "source": {
+        "kind": "licensed",
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "licence": "CC0-1.0",
+        "author": "MakeHuman team (Data Collection AB, Joel Palmius, Jonas Hauquier)",
+        "modified": "shaped with MakeHuman macro targets, clothes fitted, atlased, simplified LODs, recompressed"
+      }
+    },
+    "m-young-caucasian": {
+      "url": "/characters/m-young-caucasian.glb",
+      "albedo": "/characters/m-young-caucasian.webp",
+      "normal": "/characters/m-young-caucasian_n.webp",
+      "gender": "male",
+      "age": 23,
+      "height": 1.847,
+      "tris": [
+        25372,
+        8751,
+        2464
+      ],
+      "walk": "Walk_Loop",
+      "bytes": 707166,
+      "parts": {
+        "skin": "young_caucasian_male",
+        "hair": "short03",
+        "clothes": [
+          "male_casualsuit04"
+        ],
+        "shoes": "shoes02",
+        "eyes": "bluegreen",
+        "eyebrows": "eyebrow002",
+        "eyelashes": "eyelashes02"
+      },
+      "source": {
+        "kind": "licensed",
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "licence": "CC0-1.0",
+        "author": "MakeHuman team (Data Collection AB, Joel Palmius, Jonas Hauquier)",
+        "modified": "shaped with MakeHuman macro targets, clothes fitted, atlased, simplified LODs, recompressed"
+      }
+    },
+    "f-middle-caucasian": {
+      "url": "/characters/f-middle-caucasian.glb",
+      "albedo": "/characters/f-middle-caucasian.webp",
+      "normal": "/characters/f-middle-caucasian_n.webp",
+      "gender": "female",
+      "age": 41,
+      "height": 1.709,
+      "tris": [
+        28746,
+        9932,
+        2800
+      ],
+      "walk": "Walk_Loop",
+      "bytes": 796466,
+      "parts": {
+        "skin": "middleage_caucasian_female",
+        "hair": "long01",
+        "clothes": [
+          "female_sportsuit01"
+        ],
+        "shoes": "shoes05",
+        "eyes": "green",
+        "eyebrows": "eyebrow006",
+        "eyelashes": "eyelashes04"
+      },
+      "source": {
+        "kind": "licensed",
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "licence": "CC0-1.0",
+        "author": "MakeHuman team (Data Collection AB, Joel Palmius, Jonas Hauquier)",
+        "modified": "shaped with MakeHuman macro targets, clothes fitted, atlased, simplified LODs, recompressed"
+      }
+    },
+    "m-middle-african": {
+      "url": "/characters/m-middle-african.glb",
+      "albedo": "/characters/m-middle-african.webp",
+      "normal": "/characters/m-middle-african_n.webp",
+      "gender": "male",
+      "age": 41,
+      "height": 1.786,
+      "tris": [
+        37882,
+        13128,
+        3715
+      ],
+      "walk": "Walk_Formal_Loop",
+      "bytes": 920260,
+      "parts": {
+        "skin": "middleage_african_male",
+        "hair": "short02",
+        "clothes": [
+          "male_elegantsuit01"
+        ],
+        "shoes": "shoes03",
+        "eyes": "brown",
+        "eyebrows": "eyebrow004",
+        "eyelashes": "eyelashes02"
+      },
+      "source": {
+        "kind": "licensed",
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "licence": "CC0-1.0",
+        "author": "MakeHuman team (Data Collection AB, Joel Palmius, Jonas Hauquier)",
+        "modified": "shaped with MakeHuman macro targets, clothes fitted, atlased, simplified LODs, recompressed"
+      }
+    },
+    "f-old-asian": {
+      "url": "/characters/f-old-asian.glb",
+      "albedo": "/characters/f-old-asian.webp",
+      "normal": "/characters/f-old-asian_n.webp",
+      "gender": "female",
+      "age": 69,
+      "height": 1.571,
+      "tris": [
+        32984,
+        11414,
+        3224
+      ],
+      "walk": "Walk_Loop",
+      "bytes": 949296,
+      "parts": {
+        "skin": "old_asian_female",
+        "hair": "bob01",
+        "clothes": [
+          "female_casualsuit01"
+        ],
+        "shoes": "shoes06",
+        "eyes": "brown",
+        "eyebrows": "eyebrow008",
+        "eyelashes": "eyelashes01"
+      },
+      "source": {
+        "kind": "licensed",
+        "url": "https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html",
+        "licence": "CC0-1.0",
+        "author": "MakeHuman team (Data Collection AB, Joel Palmius, Jonas Hauquier)",
+        "modified": "shaped with MakeHuman macro targets, clothes fitted, atlased, simplified LODs, recompressed"
+      }
+    }
+  }
+}

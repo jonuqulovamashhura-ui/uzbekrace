@@ -1,0 +1,56 @@
+{
+  "name": "revline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Revline — browser-based 3D multiplayer open-world street racing for up to 20 players.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch --clear-screen=false --ignore 'client/**' server/dev.ts",
+    "build": "vite build && node scripts/build-server.mjs",
+    "serve": "node dist/server/index.mjs",
+    "share": "node scripts/share.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "loadtest": "tsx scripts/loadtest.ts",
+    "assets": "node scripts/assets/generate.mjs",
+    "assets:characters": "node scripts/assets/characters.mjs",
+    "assets:animations": "node scripts/assets/animations.mjs",
+    "perf": "tsx scripts/perf.ts",
+    "shots": "tsx scripts/shots.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@types/ws": "^8.18.1",
+    "@vitejs/plugin-react": "^6.3.1",
+    "esbuild": "^0.28.2",
+    "meshoptimizer": "^1.3.0",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "fsevents@2.3.3": true
+  }
+}

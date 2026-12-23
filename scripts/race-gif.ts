@@ -1,4 +1,4 @@
-// Records a short race for the README as a GIF, from a running dev server (npm run dev).
+﻿// Records a short race for the README as a GIF, from a running dev server (npm run dev).
 //
 // A GPU-backed Chromium (WebGPU, High preset) hosts the room; headless bots (tests/support/bot.ts) join it over the
 // network as opponents. The page's own car is driven by the same autopilot, through the game's
@@ -44,11 +44,11 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 async function main() {
   const browser = await chromium.launch({ headless: true, args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist', '--enable-webgl', '--enable-unsafe-webgpu', '--autoplay-policy=no-user-gesture-required'] });
   const ctx = await browser.newContext({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 1 });
-  await ctx.addInitScript(`try { const k='revline:settings:v1'; const s=JSON.parse(localStorage.getItem(k)||'{}'); s.graphics='high'; s.graphicsChosen=true; s.backend='webgpu'; s.dynamicResolution=false; s.volumes={master:0,engine:0,environment:0,music:0,sfx:0}; localStorage.setItem(k, JSON.stringify(s)); } catch {}`);
+  await ctx.addInitScript(`try { const k='UzbekRace:settings:v1'; const s=JSON.parse(localStorage.getItem(k)||'{}'); s.graphics='high'; s.graphicsChosen=true; s.backend='webgpu'; s.dynamicResolution=false; s.volumes={master:0,engine:0,environment:0,music:0,sfx:0}; localStorage.setItem(k, JSON.stringify(s)); } catch {}`);
   const page = await ctx.newPage();
   page.on('pageerror', (e) => console.error('[page error]', e.message));
   await page.goto(url);
-  await page.waitForFunction('window.revline && window.revline.game.ready', undefined, { timeout: 120_000 });
+  await page.waitForFunction('window.UzbekRace && window.UzbekRace.game.ready', undefined, { timeout: 120_000 });
   await page.waitForTimeout(2000);
 
   // Host a room in the page, with the fastest car and nitrous.
@@ -78,7 +78,7 @@ async function main() {
 
   // Start from the back of the grid, and drive the page's car with the autopilot.
   const started = await page.evaluate(`(async () => {
-    const S = revlineSession, G = revline.game;
+    const S = revlineSession, G = UzbekRace.game;
     await S.act({ kind: 'ready', ready: true });
     const a = await S.act({ kind: 'settings', settings: { mode: 'circuit', routeId: '${routeId}', laps: 1, timeOfDay: '${timeOfDay}', weather: 'clear', traffic: 'light', wear: 'on', collisions: true, gridOrder: 'reverse-join' } });
     const b = await S.act({ kind: 'start' });
@@ -91,7 +91,7 @@ async function main() {
     const straightCap = ${pass ? 40 : Infinity};
     window.__drive = setInterval(() => {
       const st = G.local?.predictor?.state;
-      if (!st || revline.getState().room?.phase !== 'racing') return;
+      if (!st || UzbekRace.getState().room?.phase !== 'racing') return;
       const rivals = [...G.cars.values()].filter((e) => e.slot !== G.local.slot).map((e) => ({ x: e.vis.p.x, z: e.vis.p.z, vx: e.vis.v.x, vz: e.vis.v.z }));
       const v = drive(ap, route, st, 1 / 60, { remaining: Math.max(0, route.length - ap.raceDist), rivals });
       const over = Math.hypot(st.v[0], st.v[2]) > straightCap * (ap.craft === 'avoid' ? 1.1 : 1);
@@ -100,10 +100,10 @@ async function main() {
     return JSON.stringify({ settings: a.ok || a.error, start: b.ok || b.error });
   })()`);
   console.log('start:', started);
-  await page.waitForFunction(`revline.getState().room?.phase === 'racing'`, undefined, { timeout: 30_000 });
+  await page.waitForFunction(`UzbekRace.getState().room?.phase === 'racing'`, undefined, { timeout: 30_000 });
 
   // Record from GO: screencast frames with their timestamps.
-  const dir = mkdtempSync(join(tmpdir(), 'revline-gif-'));
+  const dir = mkdtempSync(join(tmpdir(), 'UzbekRace-gif-'));
   const cdp = await ctx.newCDPSession(page);
   const frames: { file: string; t: number }[] = [];
   (cdp as unknown as { on(e: string, fn: (f: { data: string; sessionId: number; metadata: { timestamp: number } }) => void): void }).on('Page.screencastFrame', async (f) => {
@@ -120,7 +120,7 @@ async function main() {
   const tele: { t: number; pos: number; yaw: number; v: number }[] = [];
   const end = Date.now() + record * 1000 + 300;
   while (Date.now() < end) {
-    const r = await page.evaluate(`(() => { const st = revline.game.local?.predictor?.state; return st ? [revline.game.hud.position, st.w[1], Math.hypot(st.v[0], st.v[2]), revline.getState().room?.phase] : null; })()`) as [number, number, number, string] | null;
+    const r = await page.evaluate(`(() => { const st = UzbekRace.game.local?.predictor?.state; return st ? [UzbekRace.game.hud.position, st.w[1], Math.hypot(st.v[0], st.v[2]), UzbekRace.getState().room?.phase] : null; })()`) as [number, number, number, string] | null;
     if (r) tele.push({ t: Date.now() / 1000, pos: r[0], yaw: r[1], v: r[2] });
     if (r && r[3] !== 'racing') break;
     await sleep(100);
@@ -161,3 +161,5 @@ async function main() {
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });
+
+

@@ -1,4 +1,4 @@
-// Natural terrain of the fictional coastal city "Port Revel": sea to the south, a river through
+﻿// Natural terrain of the fictional coastal city "UzbekRace": sea to the south, a river through
 // the middle, hills to the west, mountains to the north. Pure functions of (x, z), deterministic.
 
 import { fbm } from '../math/rng';
@@ -73,3 +73,5 @@ export const enum Surface {
 export const SURFACE_GRIP = [0.66, 1, 0.95, 0.74, 0.55, 0.3, 0.85];
 export const SURFACE_DRAG = [0.05, 0, 0.004, 0.03, 0.1, 0.25, 0.01];
 export const SURFACE_NAMES = ['grass', 'road', 'concrete', 'dirt', 'sand', 'water', 'rock'];
+
+

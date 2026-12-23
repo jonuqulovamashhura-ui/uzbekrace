@@ -1,6 +1,6 @@
-// A car built around a production body (see vehicleAssets.ts) instead of the procedural shell.
+﻿// A car built around a production body (see vehicleAssets.ts) instead of the procedural shell.
 // The body carries its own detail (panels, lamps, grille, glass); this file adds what makes it a
-// Revline car: the player's paint and finish, working lamps, the game's steerable wheels and
+// UzbekRace car: the player's paint and finish, working lamps, the game's steerable wheels and
 // brakes at the body's own arches, an interior seen through the glass, plates, decals and every
 // visual customisation. It returns the same CarModel as the procedural builder, so the rest of
 // the game (CarView, the garage, cameras) does not need to know which kind it got.
@@ -537,3 +537,5 @@ export function buildAssetCarModel(asset: VehicleAsset, v: VehicleDef, c: Cosmet
     },
   };
 }
+
+
