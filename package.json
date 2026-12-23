@@ -54,7 +54,8 @@
     "fsevents@2.3.3": true
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-gnu": "^5.2.1"
+    "@rollup/rollup-linux-x64-gnu": "^5.2.1",
+    "@rollup/wasm-node": "^4"
   },
   "overrides": {
     "rollup": "npm:@rollup/wasm-node@^4"
