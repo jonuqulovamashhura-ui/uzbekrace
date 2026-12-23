@@ -54,6 +54,6 @@
     "fsevents@2.3.3": true
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-gnu": "*"
+    "@rollup/rollup-linux-x64-gnu": "^5.2.1"
   }
 }
